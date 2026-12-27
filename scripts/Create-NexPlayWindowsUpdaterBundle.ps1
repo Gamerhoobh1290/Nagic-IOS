@@ -1,6 +1,6 @@
 param(
     [string]$ReleasePath = ".\dist-update-release",
-    [string]$UpdaterPath = ".\dist\NexPlay Updater.exe",
+    [string]$UpdaterPath = ".\dist\Nagic Updater.exe",
     [string]$OutputRoot = ".\dist-windows-updater",
     [string]$Version = ""
 )
@@ -125,7 +125,7 @@ Assert-NoReparsePath $Output "The updater bundle output"
 New-Item -ItemType Directory -Path $Output -Force | Out-Null
 Assert-NoReparsePath $Output "The updater bundle output"
 
-$BundleName = "NexPlay-Windows-Updater-$Version"
+$BundleName = "Nagic-Windows-Updater-$Version"
 $BundleDirectory = Join-Path $Output $BundleName
 if (-not (Test-PathWithin $BundleDirectory $Output)) {
     throw "Refusing to create an updater bundle outside the output root."
@@ -137,7 +137,7 @@ if (Test-Path -LiteralPath $BundleDirectory) {
 New-Item -ItemType Directory -Path $BundleDirectory -Force | Out-Null
 Assert-NoReparsePath $BundleDirectory "The updater bundle directory"
 
-Copy-Item -LiteralPath $Updater -Destination (Join-Path $BundleDirectory "NexPlay Updater.exe") -Force
+Copy-Item -LiteralPath $Updater -Destination (Join-Path $BundleDirectory "Nagic Updater.exe") -Force
 Copy-Item -LiteralPath $ManifestPath -Destination (Join-Path $BundleDirectory "latest.json") -Force
 $ArtifactRelativePath = $ArtifactUrl.Replace('/', [IO.Path]::DirectorySeparatorChar)
 $BundleArtifactPath = [IO.Path]::GetFullPath((Join-Path $BundleDirectory $ArtifactRelativePath))
@@ -161,18 +161,18 @@ cd /d "%~dp0"
 "%~dp0NexPlay Updater.exe"
 exit /b %ERRORLEVEL%
 '@
-[IO.File]::WriteAllText((Join-Path $BundleDirectory "Install NexPlay Update.cmd"), $Launcher + [Environment]::NewLine, [Text.Encoding]::ASCII)
+[IO.File]::WriteAllText((Join-Path $BundleDirectory "Install Nagic Update.cmd"), $Launcher + [Environment]::NewLine, [Text.Encoding]::ASCII)
 
 $Readme = @"
-NexPlay Windows Update $Version
+Nagic Windows Update $Version
 
 1. Extract the complete updater ZIP before running it.
 2. Keep all files in this folder together.
-3. Double-click "Install NexPlay Update.cmd".
+3. Double-click "Install Nagic Update.cmd".
 4. Review the update details and allow Windows elevation if requested.
-5. The updater verifies the payload SHA-256, closes NexPlay, installs the update, validates the result, and can relaunch the app.
+5. The updater verifies the payload SHA-256, closes Nagic, installs the update, validates the result, and can relaunch the app.
 
-The updater targets the installed NexPlay desktop app and does not update NexPlay Offline.
+The updater targets the installed Nagic desktop app and does not update Nagic Offline.
 
 This local package is unsigned. Windows may show an Unknown publisher warning.
 Do not use the package if latest.json or the payload ZIP has been replaced.
@@ -200,7 +200,7 @@ if (Test-Path -LiteralPath $BundleShaPath) {
 }
 [IO.File]::WriteAllText($BundleShaPath, "$BundleSha256  $($BundleArchive.Name)`n", [Text.Encoding]::ASCII)
 
-Write-Host "[NexPlay] Windows updater bundle created:"
+Write-Host "[Nagic] Windows updater bundle created:"
 Write-Host "  Folder:   $BundleDirectory"
 Write-Host "  ZIP:      $BundleArchivePath"
 Write-Host "  Version:  $Version"

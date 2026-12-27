@@ -1,4 +1,4 @@
-/* Optional advanced loader. Disabled by default so NexPlay keeps the legacy runtime as the source of truth. */
+/* Optional advanced loader. Disabled by default so Nagic keeps the legacy runtime as the source of truth. */
 const isNexPlayDesktopRuntime = Boolean(window.NexPlayDesktop?.isDesktopApp);
 
 window.NEXPLAY_FLAGS = {

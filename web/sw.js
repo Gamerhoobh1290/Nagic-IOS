@@ -88,10 +88,10 @@ async function navigationNetworkFirst(request) {
   } catch (_) {
     const cache = await caches.open(CACHE_NAME);
     return await cache.match(request, { ignoreSearch: true })
-      || await cache.match(new URL('./NexPlay.html', SCOPE_URL).href)
+      || await cache.match(new URL('./Nagic.html', SCOPE_URL).href)
       || await cache.match(new URL('./index.html', SCOPE_URL).href)
-      || await cache.match(new URL('./NexPlay.mobile.html', SCOPE_URL).href)
-      || new Response('NexPlay is offline and no cached shell is available.', {
+      || await cache.match(new URL('./Nagic.mobile.html', SCOPE_URL).href)
+      || new Response('Nagic is offline and no cached shell is available.', {
         status: 503,
         headers: { 'Content-Type': 'text/plain; charset=utf-8' },
       });

@@ -1,5 +1,5 @@
 /* Legacy state object, DOM cache, and runtime variables.
- * Extracted from NexPlay.html without behavior changes. New code should use js/core, js/ui, and js/features modules. */
+ * Extracted from Nagic.html without behavior changes. New code should use js/core, js/ui, and js/features modules. */
 
 // --- STATE MANAGEMENT ---
 	        let state = {
@@ -29,7 +29,7 @@
     processingQueue: false,
     // Auto queue: when true, clicking a track builds a queue from the current view
     autoQueueEnabled: true,
-	            // NexPlay display modes (app-controlled overlays)
+	            // Nagic display modes (app-controlled overlays)
     // Crossfade settings
     crossfadeEnabled: false,
     crossfadeDuration: 0,
@@ -349,8 +349,8 @@ const aud = els.audio;
         const isDesktopRuntime = isDesktopRuntimeAvailable();
         if (description) {
             description.textContent = isDesktopRuntime
-        ? 'Search streaming music, play tracks instantly, import YouTube Music playlists, add tracks to NexPlay, or download MP3 copies in the desktop app.'
-        : 'Search streaming music, play results instantly, import YouTube Music playlists, and add tracks to NexPlay. MP3 downloads stay in the desktop app.';
+        ? 'Search streaming music, play tracks instantly, import YouTube Music playlists, add tracks to Nagic, or download MP3 copies in the desktop app.'
+        : 'Search streaming music, play results instantly, import YouTube Music playlists, and add tracks to Nagic. MP3 downloads stay in the desktop app.';
         }
         if (badges) {
             badges.innerHTML = `${renderOnlineMusicRuntimeBadge()}${renderOnlineMusicRuntimeBadge('downloads')}`;

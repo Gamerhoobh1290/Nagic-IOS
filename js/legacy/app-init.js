@@ -1,5 +1,5 @@
 /* Legacy init() definition. The modular app orchestrator calls this after modules register.
- * Extracted from NexPlay.html without behavior changes. New code should use js/core, js/ui, and js/features modules. */
+ * Extracted from Nagic.html without behavior changes. New code should use js/core, js/ui, and js/features modules. */
 
 // --- INITIALIZATION ---
 	        async function init() {

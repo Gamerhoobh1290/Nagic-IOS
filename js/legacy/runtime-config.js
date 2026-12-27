@@ -1,5 +1,5 @@
 /* Legacy constants, feature registry, defaults, and shared configuration.
- * Extracted from NexPlay.html without behavior changes. New code should use js/core, js/ui, and js/features modules. */
+ * Extracted from Nagic.html without behavior changes. New code should use js/core, js/ui, and js/features modules. */
 
 // --- CONSTANTS & CONFIG ---
 // Demo library left empty so users start with their own media.
@@ -216,14 +216,14 @@ const MUSIC_GAME_DEFINITIONS = Object.freeze([
         id: 'piano-tiles',
         title: 'NexBeat Tiles',
         icon: 'keyboard',
-        description: 'Tap falling beat tiles with fully customizable lane controls while NexPlay maps songs into fair rhythm patterns.',
+        description: 'Tap falling beat tiles with fully customizable lane controls while Nagic maps songs into fair rhythm patterns.',
         accent: 'from-cyan-500/18 via-emerald-300/10 to-transparent'
     },
     {
         id: 'math-unlock',
         title: 'Math Unlock Game',
         icon: 'calculator',
-        description: 'Pick any song from your library, solve the equation, and unlock normal NexPlay playback.',
+        description: 'Pick any song from your library, solve the equation, and unlock normal Nagic playback.',
         accent: 'from-cyan-500/18 via-cyan-400/8 to-transparent'
     },
     {
@@ -258,7 +258,7 @@ const MUSIC_GAME_DEFINITIONS = Object.freeze([
         id: 'finish-the-lyrics',
         title: 'Finish the Lyrics',
         icon: 'quote',
-        description: 'Complete missing words from lyrics already stored in your NexPlay library.',
+        description: 'Complete missing words from lyrics already stored in your Nagic library.',
         accent: 'from-rose-500/18 via-pink-300/10 to-transparent'
     },
     {
@@ -786,10 +786,10 @@ function safeArray(arr) {
 	                const method = options.level === 'error' ? 'error' : 'warn';
 	                const logger = typeof console !== 'undefined' ? console : null;
 	                if (logger && typeof logger[method] === 'function') {
-	                    logger[method](`[NexPlay:${safeSystem}] ${safeAction}`, error);
+	                    logger[method](`[Nagic:${safeSystem}] ${safeAction}`, error);
 	                }
 	                if (options.userFacing && typeof showToast === 'function') {
-	                    showToast(options.userMessage || 'NexPlay handled a settings issue safely.', options.toastType || 'error');
+	                    showToast(options.userMessage || 'Nagic handled a settings issue safely.', options.toastType || 'error');
 	                }
 	                return false;
 	            }, false);
@@ -940,7 +940,7 @@ function safeArray(arr) {
 	            const lastError = runtimeDiagnostics.lastError?.message || 'none';
 	            const lastRecovery = runtimeDiagnostics.lastRecovery?.message || 'none';
 	            return [
-	                'NexPlay Debug',
+	                'Nagic Debug',
 	                `source: ${source}`,
 	                `track: ${sanitizeText(track?.id || '') || 'none'}`,
 	                `index: ${Number.isFinite(queueIndex) ? queueIndex : -1}`,

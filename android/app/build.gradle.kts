@@ -10,12 +10,12 @@ val syncedAssetDir = layout.buildDirectory.dir("generated/nexplay/site")
 
 val syncWebAssets by tasks.registering(Sync::class) {
     group = "nexplay"
-    description = "Copies the required NexPlay web assets into the Android app assets directory."
+    description = "Copies the required Nagic web assets into the Android app assets directory."
 
     from(repoRoot) {
         include(
-            "NexPlay.html",
-            "NexPlay.mobile.html",
+            "Nagic.html",
+            "Nagic.mobile.html",
             "index.html",
             "404.html",
             "manifest.webmanifest",

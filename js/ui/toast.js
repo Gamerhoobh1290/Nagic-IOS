@@ -3,7 +3,7 @@ export function showToast(message, type = 'info') {
         window.showToast(message, type);
         return;
     }
-    console[type === 'error' ? 'error' : 'log']('[NexPlay]', message);
+    console[type === 'error' ? 'error' : 'log']('[Nagic]', message);
 }
 
 export function init() {

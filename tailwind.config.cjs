@@ -1,8 +1,8 @@
 module.exports = {
     content: [
         './index.html',
-        './NexPlay.html',
-        './NexPlay.mobile.html',
+        './Nagic.html',
+        './Nagic.mobile.html',
         './components/**/*.html',
         './js/**/*.js'
     ],

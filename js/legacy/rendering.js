@@ -1,5 +1,5 @@
 /* Legacy DOM rendering for library, stats, settings, smart cards, and games.
- * Extracted from NexPlay.html without behavior changes. New code should use js/core, js/ui, and js/features modules. */
+ * Extracted from Nagic.html without behavior changes. New code should use js/core, js/ui, and js/features modules. */
 
 // --- UI RENDERING & UTILS ---
 function buildFirstTrackByIdLookup(tracks = []) {
@@ -353,7 +353,7 @@ function syncWindowedOnlineCoverCrop(track = null, coverEl = null, coverSrc = ''
 	            if (fsModeArtist) fsModeArtist.textContent = safeTrack?.artist || 'Playback idle';
 	            const cover = safeTrack
 	                ? getTrackCoverOrFallback(safeTrack)
-	                : buildTrackCoverPlaceholderDataUri({ title: 'NexPlay', artist: 'Ready', type: 'audio' });
+	                : buildTrackCoverPlaceholderDataUri({ title: 'Nagic', artist: 'Ready', type: 'audio' });
 	            const miniCover = document.getElementById('mini-cover');
 	            const windowedCover = document.getElementById('windowedModeCoverArt');
 	            const windowedBg = document.getElementById('windowedModeBgArt');
@@ -1853,7 +1853,7 @@ function renderMusicGameMemoryPlaylistRuntime(memory = getMusicGamesState().memo
                 <ul class="mt-4 space-y-3 text-sm leading-7 text-gray-300">
                     <li>Each step plays a 10-second snippet with no tile highlight.</li>
                     <li>Wrong picks add strikes and reset current input for the same round.</li>
-                    <li>If a snippet source fails, NexPlay automatically swaps to a fresh pattern.</li>
+                    <li>If a snippet source fails, Nagic automatically swaps to a fresh pattern.</li>
                     <li>Three strikes restarts the round with the same difficulty.</li>
                 </ul>
                 <div class="mt-6 rounded-[1.5rem] border border-white/10 bg-black/30 px-4 py-4">
@@ -1884,11 +1884,11 @@ function resetMusicGamePlayerShell() {
     const fsTitle = getCachedElement('fsModeTrackTitle');
     const fsArtist = getCachedElement('fsModeTrackArtist');
     if (miniTitle) miniTitle.textContent = 'Standby';
-    if (miniArtist) miniArtist.textContent = 'NexPlay OS';
+    if (miniArtist) miniArtist.textContent = 'Nagic OS';
     if (windowedTitle) windowedTitle.textContent = 'Standby';
-    if (windowedArtist) windowedArtist.textContent = 'NexPlay OS';
+    if (windowedArtist) windowedArtist.textContent = 'Nagic OS';
     if (fsTitle) fsTitle.textContent = 'Standby';
-    if (fsArtist) fsArtist.textContent = 'NexPlay OS';
+    if (fsArtist) fsArtist.textContent = 'Nagic OS';
     if (miniCover) {
         miniCover.src = '';
         miniCover.classList.add('hidden');
@@ -3112,7 +3112,7 @@ async function buildPianoTilesBeatmapFromAudioBuffer(audioBuffer, track = null) 
             duration,
             source: 'analysis-assisted-grid',
             bpmEstimate,
-            analysisSummary: 'Waveform peaks were sparse, so NexPlay filled a steady rhythm grid.'
+            analysisSummary: 'Waveform peaks were sparse, so Nagic filled a steady rhythm grid.'
         });
     }
     return sanitizePianoTilesBeatmapEntry({
@@ -3210,7 +3210,7 @@ async function analyzePianoTilesTrack(track = null, options = {}) {
         trackKey: getPianoTilesTrackCacheKey(track),
         trackId: track.id
     });
-    if (!beatmap) throw new Error('NexPlay could not build a playable beatmap for this song.');
+    if (!beatmap) throw new Error('Nagic could not build a playable beatmap for this song.');
     persistPianoTilesBeatmap(track, beatmap);
     setPianoTilesAnalysisStatus('Beatmap cached. Launching run...', 100);
     await waitForMusicGame(160);
@@ -3878,8 +3878,8 @@ function renderMusicGamesHub() {
                         <i data-lucide="gamepad-2" class="h-4 w-4"></i>
                         Music Games
                     </div>
-                    <h2 class="mt-4 text-3xl md:text-5xl font-black tracking-tight text-white">Turn your music library into a playable NexPlay arcade.</h2>
-                    <p class="mt-4 max-w-2xl text-sm md:text-base leading-7 text-gray-300">Every game in this hub is driven by songs already inside NexPlay, including imported tracks and saved online music. Pick a mode, stay inside the app, and jump back to the hub whenever you want.</p>
+                    <h2 class="mt-4 text-3xl md:text-5xl font-black tracking-tight text-white">Turn your music library into a playable Nagic arcade.</h2>
+                    <p class="mt-4 max-w-2xl text-sm md:text-base leading-7 text-gray-300">Every game in this hub is driven by songs already inside Nagic, including imported tracks and saved online music. Pick a mode, stay inside the app, and jump back to the hub whenever you want.</p>
                 </div>
                 <div class="grid gap-3 sm:grid-cols-2 xl:grid-cols-4">
                     <div class="rounded-[1.4rem] border border-white/10 bg-black/25 px-4 py-4">
@@ -3911,7 +3911,7 @@ function renderMusicGamesHub() {
                     <div>
                         <div class="text-[11px] font-black uppercase tracking-[0.18em] text-cyan-200">Library Required</div>
                         <h3 class="mt-3 text-2xl font-black text-white">Add a few songs to your library to wake up Music Games.</h3>
-                        <p class="mt-2 max-w-2xl text-sm leading-7 text-gray-400">The hub stays visible, but each game needs songs from your NexPlay library before it can run. Imported tracks, saved online music, cover art, artists, lyrics, and play counts unlock richer rounds automatically.</p>
+                        <p class="mt-2 max-w-2xl text-sm leading-7 text-gray-400">The hub stays visible, but each game needs songs from your Nagic library before it can run. Imported tracks, saved online music, cover art, artists, lyrics, and play counts unlock richer rounds automatically.</p>
                     </div>
                     <div class="flex flex-wrap gap-3">
                         <button onclick="requestMediaImport()" class="rounded-2xl bg-white px-5 py-3 text-sm font-black uppercase tracking-[0.14em] text-black transition hover:scale-[1.02]">Import Songs</button>
@@ -4007,7 +4007,7 @@ function submitMusicGameMathUnlock(event) {
         renderMusicGames();
         return false;
     }
-    math.feedback = `"${track.title}" unlocked. NexPlay is handing playback back to the main player.`;
+    math.feedback = `"${track.title}" unlocked. Nagic is handing playback back to the main player.`;
     math.unlockedTrackId = track.id;
     clearMusicGamePlaybackSnapshot();
     stopMusicGamePreview({ restore: false, resetShell: false });
@@ -4444,7 +4444,7 @@ function renderPianoTilesKeyStrip(bindings = loadPianoTilesKeyBindings(), option
 function renderPianoTilesStartScreen() {
     const tracks = getPianoTilesCandidateTracks();
     if (!tracks.length) {
-        return renderMusicGameShell('piano-tiles', renderMusicGameUnavailable('NexBeat Tiles Needs Songs', 'Add local songs or saved online music to your NexPlay library first.', 'Back To Hub'));
+        return renderMusicGameShell('piano-tiles', renderMusicGameUnavailable('NexBeat Tiles Needs Songs', 'Add local songs or saved online music to your Nagic library first.', 'Back To Hub'));
     }
     loadPianoTilesKeyBindings();
     const piano = getMusicGamesState().pianoTiles;
@@ -4732,7 +4732,7 @@ function renderMathUnlockGame() {
                     <div>
                         <div class="text-[10px] font-black uppercase tracking-[0.18em] text-gray-500">Track Picker</div>
                         <h3 class="mt-2 text-xl font-black text-white">Choose the song you want to unlock.</h3>
-                        <p class="mt-2 max-w-2xl text-sm leading-7 text-gray-400">Selecting a track opens a math-only unlock popup inside NexPlay. Solve it and the main player takes over normally.</p>
+                        <p class="mt-2 max-w-2xl text-sm leading-7 text-gray-400">Selecting a track opens a math-only unlock popup inside Nagic. Solve it and the main player takes over normally.</p>
                     </div>
                     <div class="text-xs font-mono text-gray-500">${tracks.length} library tracks</div>
                 </div>
@@ -4765,7 +4765,7 @@ function renderMathUnlockGame() {
                                 <div class="rounded-[1.3rem] border border-white/10 bg-black/35 px-4 py-4">
                                     <div class="text-[10px] font-black uppercase tracking-[0.18em] text-gray-500">Math Only</div>
                                     <div class="mt-3 text-3xl font-black tracking-tight text-white">${escapeHtml(challenge.prompt)}</div>
-                                    <p class="mt-2 text-sm leading-7 text-gray-400">No timer. Solve the equation and NexPlay unlocks normal playback immediately.</p>
+                                    <p class="mt-2 text-sm leading-7 text-gray-400">No timer. Solve the equation and Nagic unlocks normal playback immediately.</p>
                                 </div>
                                 <label class="block">
                                     <span class="text-xs font-black uppercase tracking-[0.16em] text-gray-400">Your answer</span>
@@ -4800,7 +4800,7 @@ function renderSnakeGame() {
 function renderSongRaceGame() {
     const tracks = getMusicGameLocalAudioTracks();
     if (tracks.length < 3) {
-        return renderMusicGameShell('song-race', renderMusicGameUnavailable('Song Race Needs More Songs', 'Add at least three library tracks so NexPlay can draft a competitive race grid.', 'Back To Hub'));
+        return renderMusicGameShell('song-race', renderMusicGameUnavailable('Song Race Needs More Songs', 'Add at least three library tracks so Nagic can draft a competitive race grid.', 'Back To Hub'));
     }
     const race = getMusicGamesState().songRace;
     if (!race.running && !race.lanes.length) {
@@ -4827,7 +4827,7 @@ function renderSongRaceGame() {
 function renderMemoryPlaylistGame() {
     const tracks = getMusicGameLocalAudioTracks();
     if (tracks.length < 4) {
-        return renderMusicGameShell('memory-playlist', renderMusicGameUnavailable('Memory Playlist Needs More Songs', 'Add at least four library tracks so NexPlay can generate replay patterns with decoys.', 'Back To Hub'));
+        return renderMusicGameShell('memory-playlist', renderMusicGameUnavailable('Memory Playlist Needs More Songs', 'Add at least four library tracks so Nagic can generate replay patterns with decoys.', 'Back To Hub'));
     }
     const memory = getMusicGamesState().memoryPlaylist;
     return renderMusicGameShell('memory-playlist', `<div id="music-games-memory-runtime">${renderMusicGameMemoryPlaylistRuntime(memory, tracks)}</div>`);
@@ -5299,7 +5299,7 @@ async function answerWhosThatArtist(value = '') {
     quiz.answered = true;
     const wasCorrect = quiz.selectedArtist === quiz.correctArtist;
     quiz.feedback = wasCorrect
-        ? 'Correct. NexPlay matched the artist.'
+        ? 'Correct. Nagic matched the artist.'
         : `Not this round. The correct artist was ${quiz.correctArtist || 'Unknown artist'}.`;
     renderMusicGames();
     await restoreMusicGamePlayback();
@@ -5445,7 +5445,7 @@ async function startFinishTheLyricsRound(options = {}) {
         lyrics.selectedWord = '';
         lyrics.answered = false;
         lyrics.feedback = '';
-        lyrics.unavailableReason = 'This game now needs synced (timed) lyrics. Add LRC-style lyrics so NexPlay can replay the exact line after a correct answer.';
+        lyrics.unavailableReason = 'This game now needs synced (timed) lyrics. Add LRC-style lyrics so Nagic can replay the exact line after a correct answer.';
         renderMusicGames();
         return false;
     }

@@ -11,7 +11,7 @@
 
 [[redirects]]
   from = "/"
-  to = "/NexPlay.html"
+  to = "/Nagic.html"
   status = 200
   force = true
 
@@ -21,12 +21,12 @@
     Cache-Control = "no-cache"
 
 [[headers]]
-  for = "/NexPlay.mobile.html"
+  for = "/Nagic.mobile.html"
   [headers.values]
     Cache-Control = "no-cache"
 
 [[headers]]
-  for = "/NexPlay.html"
+  for = "/Nagic.html"
   [headers.values]
     Cache-Control = "no-cache"
 

@@ -1,6 +1,6 @@
-# NexPlay Next Layer
+# Nagic Next Layer
 
-This folder contains the incremental migration layer for the legacy `NexPlay.html` application.
+This folder contains the incremental migration layer for the legacy `Nagic.html` application.
 
 - `core/`: feature flags, typed store, selectors, playback logic, plugin registry.
 - `services/`: IndexedDB adapter, sync service, automation engine, background jobs, observability, semantic intelligence, PWA bootstrap, File System Access persistence, security guards.

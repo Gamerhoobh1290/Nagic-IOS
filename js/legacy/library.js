@@ -1,5 +1,5 @@
 /* Legacy local library import, metadata, artwork, and lyrics setup.
- * Extracted from NexPlay.html without behavior changes. New code should use js/core, js/ui, and js/features modules. */
+ * Extracted from Nagic.html without behavior changes. New code should use js/core, js/ui, and js/features modules. */
 
 // --- CORE FUNCTIONALITY ---
 
@@ -105,7 +105,7 @@ function importDesktopMediaEntries(entries = []) {
             appendOnlineMusicImportReviewItem({
                 kind: 'metadata',
                 title: `${trackData.title || fileName} needs review`,
-                detail: `Imported without ${missingBits}. NexPlay will try to enrich it later.`,
+                detail: `Imported without ${missingBits}. Nagic will try to enrich it later.`,
                 trackId: trackData.id
             });
         }
@@ -226,7 +226,7 @@ function handleFiles(fileList) {
             appendOnlineMusicImportReviewItem({
                 kind: 'metadata',
                 title: `${trackData.title || file.name} needs review`,
-                detail: `Imported without ${missingBits}. NexPlay will try to enrich it later.`,
+                detail: `Imported without ${missingBits}. Nagic will try to enrich it later.`,
                 trackId: trackData.id
             });
         }

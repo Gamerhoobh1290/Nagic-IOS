@@ -1,6 +1,6 @@
-# NexPlay Offline Web
+# Nagic Offline Web
 
-This is a standalone offline web edition of NexPlay. It is separate from the original NexPlay project and is designed to keep working when Wi-Fi is off.
+This is a standalone offline web edition of Nagic. It is separate from the original Nagic project and is designed to keep working when Wi-Fi is off.
 
 ## Run
 
@@ -25,11 +25,11 @@ npm run dist:win
 
 Build outputs are written to `dist-installer/`:
 
-- `NexPlay Offline Setup 1.0.0 x64.exe`: Windows installer.
-- `NexPlay Offline Portable 1.0.0 x64.exe`: portable executable.
-- `win-unpacked/NexPlay Offline.exe`: unpacked executable for smoke testing.
+- `Nagic Offline Setup 1.0.1 x64.exe`: Windows installer.
+- `Nagic Offline Portable 1.0.1 x64.exe`: portable executable.
+- `win-unpacked/Nagic Offline.exe`: unpacked executable for smoke testing.
 
-The app icon is generated from the original NexPlay icon by `tools/create-offline-icon.ps1` and written to `assets/nexplay-offline-icon.ico`.
+The app icon is generated from the original Nagic icon by `tools/create-offline-icon.ps1` and written to `assets/nexplay-offline-icon.ico`.
 
 ## Offline Behavior
 
@@ -44,7 +44,7 @@ The app icon is generated from the original NexPlay icon by `tools/create-offlin
 
 ## Files
 
-- `NexPlay.html` and `NexPlay.mobile.html`: offline-patched copies of the NexPlay web shell.
+- `NexPlay.html` and `NexPlay.mobile.html`: offline-patched copies of the Nagic web shell.
 - `offline/offline-mode.js`: network guard and offline route handling.
 - `offline/offline-mode.css`: blocked-surface styles.
 - `sw.js`: offline-first service worker.

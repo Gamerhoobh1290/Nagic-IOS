@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>NexPlay - Hyperion OS</title>
+    <title>Nagic - Hyperion OS</title>
     <meta name="theme-color" content="#06b6d4">
     <link rel="icon" href="/NexPlay_N_final_256.ico" type="image/x-icon">
 
@@ -421,7 +421,7 @@
 	            color: #cbd5e1;
 	            margin-top: 2px;
 	        }
-	        /* --- NEXPLAY VIDEO DNA (videoFsMode) --- */
+	        /* --- NAGIC VIDEO DNA (videoFsMode) --- */
 	        #videoFsModeOverlay {
 	            background:
 	                radial-gradient(circle at 18% 20%, rgba(6, 182, 212, 0.12), transparent 30%),
@@ -1307,7 +1307,7 @@
                         <i data-lucide="triangle" class="w-5 h-5 text-black fill-black rotate-90"></i>
                     </div>
                     <div>
-                        <h1 class="font-black text-xl tracking-tight text-white leading-none">NEXPLAY</h1>
+                        <h1 class="font-black text-xl tracking-tight text-white leading-none">NAGIC</h1>
                         <span class="text-[9px] font-mono text-gray-400 tracking-[0.3em] uppercase">Hyperion Build</span>
                     </div>
                 </div>
@@ -1518,7 +1518,7 @@
                             <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-2">
                                 <div>
                                     <h2 class="text-white font-bold text-sm md:text-base tracking-wide">Video URL Hub</h2>
-                                    <p class="text-xs text-gray-400">Paste YouTube, Vimeo, Dailymotion, or direct video links to watch inside NexPlay.</p>
+                                    <p class="text-xs text-gray-400">Paste YouTube, Vimeo, Dailymotion, or direct video links to watch inside Nagic.</p>
                                 </div>
                                 <span class="text-[10px] font-mono uppercase tracking-[0.16em] text-gray-500">Paste -> Load -> Watch</span>
                             </div>
@@ -1527,9 +1527,9 @@
                                 <button id="video-url-load-btn" class="px-4 py-3 rounded-xl bg-white text-black text-xs font-black uppercase tracking-wide hover:scale-[1.02] transition-transform">Load</button>
                                 <button id="video-url-save-btn" class="px-4 py-3 rounded-xl bg-white/10 border border-white/15 text-white text-xs font-bold uppercase tracking-wide hover:bg-white/20 transition-colors">Save</button>
                             </div>
-                            <p id="video-url-feedback" class="text-xs text-gray-400">Ready. Paste a URL and NexPlay will auto-detect the player.</p>
+                            <p id="video-url-feedback" class="text-xs text-gray-400">Ready. Paste a URL and Nagic will auto-detect the player.</p>
                             <div id="video-url-player" class="video-url-player-shell rounded-xl overflow-hidden border border-white/10">
-                                <div class="video-url-placeholder">Paste a video URL to start watching inside NexPlay.</div>
+                                <div class="video-url-placeholder">Paste a video URL to start watching inside Nagic.</div>
                             </div>
                             <div class="pt-1">
                                 <div class="flex items-center justify-between mb-2">
@@ -1610,7 +1610,7 @@
             <!-- Info -->
 	            <div class="hidden sm:block min-w-[120px] max-w-[200px] cursor-pointer" onclick="openNowPlaying()">
                 <div id="mini-title" class="text-sm font-bold text-white truncate">Standby</div>
-                <div id="mini-artist" class="text-xs text-gray-400 truncate font-mono">NexPlay OS</div>
+                <div id="mini-artist" class="text-xs text-gray-400 truncate font-mono">Nagic OS</div>
             </div>
 
             <!-- Controls -->
@@ -1991,7 +1991,7 @@
                     </div>
                     <div class="flex-1 min-w-0">
                         <div id="command-palette-title" class="text-sm font-black uppercase tracking-[0.22em] text-white">Command Palette</div>
-                        <div id="command-palette-subtitle" class="text-xs text-gray-400">Jump through NexPlay actions, views, and tracks.</div>
+                        <div id="command-palette-subtitle" class="text-xs text-gray-400">Jump through Nagic actions, views, and tracks.</div>
                     </div>
                     <button onclick="closeCommandPalette()" class="p-2 rounded-full text-gray-500 hover:text-white hover:bg-white/10 transition" aria-label="Close command palette">
                         <i data-lucide="x" class="w-5 h-5"></i>
@@ -2338,7 +2338,7 @@
             processingQueue: false,
             // Auto queue: when true, clicking a track builds a queue from the current view
             autoQueueEnabled: true,
-	            // NexPlay display modes (app-controlled overlays)
+	            // Nagic display modes (app-controlled overlays)
             // Crossfade settings
             crossfadeEnabled: false,
             crossfadeDuration: 0,
@@ -3646,7 +3646,7 @@ isQueueOverlayOpen: false
             if (!source) {
                 const placeholder = document.createElement('div');
                 placeholder.className = 'video-url-placeholder';
-                placeholder.textContent = 'Paste a video URL to start watching inside NexPlay.';
+                placeholder.textContent = 'Paste a video URL to start watching inside Nagic.';
                 host.appendChild(placeholder);
                 return;
             }
@@ -3962,7 +3962,7 @@ isQueueOverlayOpen: false
             const input = document.getElementById('video-url-input');
             if (input) input.value = source.canonicalUrl || source.rawUrl || '';
             if (source.sourceType === 'youtube' && !getSafeAppOrigin()) {
-                updateVideoUrlFeedback('YouTube embeds can fail in local/app mode (Error 153). Open NexPlay on http://localhost for inline playback.', 'warn');
+                updateVideoUrlFeedback('YouTube embeds can fail in local/app mode (Error 153). Open Nagic on http://localhost for inline playback.', 'warn');
             } else {
                 updateVideoUrlFeedback(`Loaded ${source.platformLabel || 'video'} player.`, 'success');
             }
@@ -4045,7 +4045,7 @@ isQueueOverlayOpen: false
             persistVideoUrlLibrary();
             persistExtendedStores();
             renderVideoUrlLibrary();
-            updateVideoUrlFeedback('Video link saved to your NexPlay library.', 'success');
+            updateVideoUrlFeedback('Video link saved to your Nagic library.', 'success');
             if (!opts.quiet) showToast('Video link saved.', 'info');
             return entry;
         }
@@ -7293,25 +7293,25 @@ isQueueOverlayOpen: false
         }
 
         const SETTINGS_HELP_TEXT = Object.freeze({
-            themeMode: 'Choose how NexPlay looks overall. Dark is easier in dim rooms, Light is brighter in daylight, and System follows your device setting automatically.',
+            themeMode: 'Choose how Nagic looks overall. Dark is easier in dim rooms, Light is brighter in daylight, and System follows your device setting automatically.',
             density: 'Changes how roomy or compact the layout feels. Cozy leaves more breathing room, while Compact fits more controls and tracks on screen.',
             defaultViewMode: 'Choose how your library usually appears when a track list opens. List is easier to scan quickly, while Grid gives artwork more space.',
-            defaultStartTab: 'Pick the section NexPlay opens to when the app starts so you land where you normally begin.',
+            defaultStartTab: 'Pick the section Nagic opens to when the app starts so you land where you normally begin.',
             sidebarWidth: 'Makes the left navigation panel narrower or wider. A wider sidebar is easier to read; a narrower one gives more room to your library.',
             visualizerIntensity: 'Controls how strong the visual motion and audio-reactive effects feel. Higher values look more energetic, lower values feel calmer.',
             reducedMotion: 'Turns down most animations and hover movement. This can make the interface feel steadier and more comfortable if motion is distracting.',
             autoplayOnTrackClick: 'When this is on, selecting a track starts playback right away. When it is off, the track loads first and waits for you to press play.',
-            seekStepSeconds: 'Sets how far NexPlay jumps when you use skip or seek controls. Larger values move faster through a track, smaller values feel more precise.',
+            seekStepSeconds: 'Sets how far Nagic jumps when you use skip or seek controls. Larger values move faster through a track, smaller values feel more precise.',
             speedAudio: 'Sets the normal playback speed for songs, podcasts, and other audio files. A value of 1.00x means the sound plays at its natural speed.',
             speedVideo: 'Sets the normal playback speed for videos. This is useful if you usually watch a little faster or slower than normal.',
             skipIntroSeconds: 'Automatically moves past the first part of playback by this amount. Helpful for long intros, spoken lead-ins, or empty silence at the start.',
             skipOutroSeconds: 'Leaves the last part of playback early by this amount. Helpful for long fade-outs, credits, or silence at the end of a file.',
-            pauseWhenHidden: 'Pauses playback when NexPlay is no longer the active tab or window. This helps prevent audio or video from continuing in the background by accident.',
+            pauseWhenHidden: 'Pauses playback when Nagic is no longer the active tab or window. This helps prevent audio or video from continuing in the background by accident.',
             localResume: 'Remembers where you stopped in imported files so you can continue later instead of finding your place again.',
             onlineResume: 'Remembers where you stopped in pasted links and embedded online videos so longer content is easier to return to.',
             minimumDurationSeconds: 'Only saves a resume point for media longer than this amount. Short clips usually do not need a saved place.',
-            historyLimit: 'Controls how many recently played items NexPlay keeps in your history list before older ones drop off.',
-            privateSessionMode: 'Stops NexPlay from saving new history, new resume points, and related listening traces for this session. It is useful when you want temporary privacy.',
+            historyLimit: 'Controls how many recently played items Nagic keeps in your history list before older ones drop off.',
+            privateSessionMode: 'Stops Nagic from saving new history, new resume points, and related listening traces for this session. It is useful when you want temporary privacy.',
             rememberPerVideoAdjustments: 'Saves video tuning like brightness, contrast, and sharpness for each individual video so each one can keep its own look.',
             fullscreenBehavior: 'Choose what happens when you open a video. Manual stays in the standard view, Immersive opens the larger cinematic view, and Immersive + Fullscreen also asks the browser for fullscreen.',
             pipBehavior: 'Controls whether Picture in Picture stays a manual choice or turns on automatically when you enter video mode.',
@@ -7320,12 +7320,12 @@ isQueueOverlayOpen: false
             favoriteWeight: 'Tells Smart Auto-Queue how strongly it should favor tracks you marked as favorites. Higher values bring favorites forward more often.',
             recencyWeight: 'Tells Smart Auto-Queue how much recent activity should matter. Higher values make newer or more recently touched tracks show up more often.',
             sameArtistPenalty: 'Reduces back-to-back picks from the same artist. Higher values create more variety between artists.',
-            tagAffinityWeight: 'Gives more weight to matching tags and similar moods when NexPlay builds an automatic queue.',
+            tagAffinityWeight: 'Gives more weight to matching tags and similar moods when Nagic builds an automatic queue.',
             longFormBias: 'Moves automatic queues toward shorter or longer content. Negative values lean shorter, while positive values lean longer.',
             storyModeAggression: 'Controls how strongly Story Mode shapes a queue from warmup to peak to cooldown. Higher values make the progression feel more dramatic.'
         });
         const SETTINGS_PROFILE_HELP_TEXT = Object.freeze({
-            default: 'Resets playback, appearance, resume, queue, and video behavior to NexPlay\u2019s original balanced defaults.',
+            default: 'Resets playback, appearance, resume, queue, and video behavior to Nagic\u2019s original balanced defaults.',
             focus: 'A calmer, tighter setup for reading, studying, or background listening with less motion and fewer surprises.',
             cinema: 'A more visual, video-first setup with larger presentation choices and a more theatrical feel.',
             gym: 'A brighter, more energetic setup that favors quick browsing and faster-paced listening.',
@@ -9095,7 +9095,7 @@ isQueueOverlayOpen: false
             navigator.mediaSession.metadata = new MediaMetadata({
                 title: track.title || 'Unknown',
                 artist: track.artist || 'Unknown',
-                album: 'NexPlay',
+                album: 'Nagic',
                 artwork: art
             });
             updateMediaPositionState(true);
@@ -10612,7 +10612,7 @@ isQueueOverlayOpen: false
             const now = new Date();
             const stamp = `${now.getFullYear()}${String(now.getMonth() + 1).padStart(2, '0')}${String(now.getDate()).padStart(2, '0')}_${String(now.getHours()).padStart(2, '0')}${String(now.getMinutes()).padStart(2, '0')}`;
             link.href = URL.createObjectURL(blob);
-            link.download = `nexplay_backup_${stamp}.json`;
+            link.download = `nagic_backup_${stamp}.json`;
             document.body.appendChild(link);
             link.click();
             document.body.removeChild(link);
@@ -11374,7 +11374,7 @@ isQueueOverlayOpen: false
         function getCommandPaletteContextConfig(context = state.commandPaletteContext) {
             const defaults = {
                 title: 'Command Palette',
-                subtitle: 'Jump through NexPlay actions, views, and tracks.',
+                subtitle: 'Jump through Nagic actions, views, and tracks.',
                 placeholder: 'Search commands, tabs, or tracks...'
             };
             if (!context || !context.kind) return defaults;
@@ -11386,7 +11386,7 @@ isQueueOverlayOpen: false
                 return {
                     title: 'Track Actions',
                     subtitle,
-                    placeholder: 'Search track actions or NexPlay commands...'
+                    placeholder: 'Search track actions or Nagic commands...'
                 };
             }
             if (context.kind === 'selection') {
@@ -11394,7 +11394,7 @@ isQueueOverlayOpen: false
                 return {
                     title: 'Selection Actions',
                     subtitle: `${count} track${count === 1 ? '' : 's'} selected`,
-                    placeholder: 'Search selection actions or NexPlay commands...'
+                    placeholder: 'Search selection actions or Nagic commands...'
                 };
             }
             if (context.kind === 'library') {
@@ -11402,7 +11402,7 @@ isQueueOverlayOpen: false
                 return {
                     title: 'Library Actions',
                     subtitle: activeTab ? `${activeTab.l} shortcuts for the current view` : 'Right-click shortcuts for the current view',
-                    placeholder: 'Search library actions or NexPlay commands...'
+                    placeholder: 'Search library actions or Nagic commands...'
                 };
             }
             return defaults;
@@ -12251,7 +12251,7 @@ isQueueOverlayOpen: false
                     state.isPlaying = false;
                     resetProgressUI();
                     document.getElementById('mini-title').innerText = "Standby";
-                    document.getElementById('mini-artist').innerText = "NexPlay OS";
+                    document.getElementById('mini-artist').innerText = "Nagic OS";
                     document.getElementById('mini-cover').src = "";
                     document.getElementById('mini-cover').classList.add('hidden');
                     updatePlayIcons();

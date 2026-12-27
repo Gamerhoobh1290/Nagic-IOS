@@ -3,7 +3,7 @@ param(
     [string]$OutputPath = ".\dist-update-release",
     [string]$Version = "",
     [string]$BaseUrl = "",
-    [string]$Notes = "NexPlay update"
+    [string]$Notes = "Nagic update"
 )
 
 $ErrorActionPreference = "Stop"
@@ -31,7 +31,7 @@ if ([string]::IsNullOrWhiteSpace($Version)) {
 
 $Payload = Resolve-Path -LiteralPath $PayloadPath
 $Required = @(
-    "NexPlay.exe",
+    "Nagic.exe",
     "chrome_100_percent.pak",
     "chrome_200_percent.pak",
     "icudtl.dat",
@@ -50,7 +50,7 @@ foreach ($RelativePath in $Required) {
 
 New-Item -ItemType Directory -Path $OutputPath -Force | Out-Null
 $Output = Resolve-Path -LiteralPath $OutputPath
-$ZipName = "NexPlay-win-x64-$Version.zip"
+$ZipName = "Nagic-win-x64-$Version.zip"
 $ZipPath = Join-Path $Output $ZipName
 $ManifestPath = Join-Path $Output "latest.json"
 
@@ -94,7 +94,7 @@ $ManifestJson = $Manifest | ConvertTo-Json -Depth 8
 $Utf8NoBom = New-Object System.Text.UTF8Encoding($false)
 [IO.File]::WriteAllText($ManifestPath, $ManifestJson + [Environment]::NewLine, $Utf8NoBom)
 
-Write-Host "[NexPlay] Update package created:"
+Write-Host "[Nagic] Update package created:"
 Write-Host "  ZIP:      $ZipPath"
 Write-Host "  Manifest: $ManifestPath"
 Write-Host "  Version:  $Version"

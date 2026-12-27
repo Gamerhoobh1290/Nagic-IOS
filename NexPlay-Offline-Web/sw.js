@@ -1,4 +1,4 @@
-const CACHE_NAME = 'nexplay-offline-web-v4';
+const CACHE_NAME = 'nexplay-offline-web-v5';
 const METADATA_CACHE_NAME = 'nexplay-offline-metadata-v1';
 const CORE_ASSETS = [
     './',
@@ -122,7 +122,7 @@ self.addEventListener('fetch', (event) => {
     if (!isLocalRequest(request)) {
         event.respondWith(new Response('', {
             status: 451,
-            statusText: 'Network blocked in NexPlay Offline'
+            statusText: 'Network blocked in Nagic Offline'
         }));
         return;
     }

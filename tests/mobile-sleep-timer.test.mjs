@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import test, { mock } from 'node:test';
 
-const mobile = fs.readFileSync(new URL('../NexPlay.mobile.html', import.meta.url), 'utf8');
+const mobile = fs.readFileSync(new URL('../Nagic.mobile.html', import.meta.url), 'utf8');
 
 /**
  * Pull a top-level function's source out of the shell by brace matching so the

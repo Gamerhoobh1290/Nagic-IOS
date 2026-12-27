@@ -134,7 +134,7 @@ test('desktop onboarding appears only while a normal-route preset is unselected'
 
 test('preset UI is desktop-only, persisted before rendering, and available in Settings', () => {
     const index = read('index.html');
-    const mobile = read('NexPlay.mobile.html');
+    const mobile = read('Nagic.mobile.html');
     const init = read('js/legacy/app-init.js');
     const settings = read('js/legacy/settings-and-video.js');
 

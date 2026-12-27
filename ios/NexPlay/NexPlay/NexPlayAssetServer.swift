@@ -9,7 +9,7 @@ final class NexPlayAssetServer {
 
     private let host = "127.0.0.1"
     private let port: UInt16 = 5000
-    private let homePath = "/NexPlay.mobile.html"
+    private let homePath = "/Nagic.mobile.html"
     private let healthPath = "/__nexplay_health"
     private let acceptQueue = DispatchQueue(label: "com.nexplay.ios.asset-server.accept")
     private let requestQueue = DispatchQueue(label: "com.nexplay.ios.asset-server.request", attributes: .concurrent)
@@ -34,7 +34,7 @@ final class NexPlayAssetServer {
         guard socketDescriptor >= 0 else {
             throw ServerError(
                 title: "Local Server Failed",
-                message: "NexPlay could not create a local network socket."
+                message: "Nagic could not create a local network socket."
             )
         }
 
@@ -69,7 +69,7 @@ final class NexPlayAssetServer {
             if currentErrno == EADDRINUSE {
                 throw ServerError(
                     title: "Port 5000 Unavailable",
-                    message: "NexPlay could not bind http://localhost:\(port)/ because that port is already in use. Close the conflicting app and retry."
+                    message: "Nagic could not bind http://localhost:\(port)/ because that port is already in use. Close the conflicting app and retry."
                 )
             }
 

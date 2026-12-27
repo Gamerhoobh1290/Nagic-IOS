@@ -91,7 +91,7 @@
             actionRegistry: actionRegistry
         };
 
-        notify('NexPlay Next loaded in file mode.', 'info');
+        notify('Nagic Next loaded in file mode.', 'info');
     }
 
     function wireAutomationEvents(engine) {

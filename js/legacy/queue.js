@@ -1,5 +1,5 @@
 /* Legacy queue management, queue overlay, drag/drop ordering, and backup operations.
- * Extracted from NexPlay.html without behavior changes. New code should use js/core, js/ui, and js/features modules. */
+ * Extracted from Nagic.html without behavior changes. New code should use js/core, js/ui, and js/features modules. */
 
 // --- QUEUE MANAGEMENT ---
 /**
@@ -1556,7 +1556,7 @@ function exportBackup() {
     const now = new Date();
     const stamp = `${now.getFullYear()}${String(now.getMonth() + 1).padStart(2, '0')}${String(now.getDate()).padStart(2, '0')}_${String(now.getHours()).padStart(2, '0')}${String(now.getMinutes()).padStart(2, '0')}`;
     link.href = URL.createObjectURL(blob);
-    link.download = `nexplay_backup_${stamp}.json`;
+    link.download = `nagic_backup_${stamp}.json`;
     document.body.appendChild(link);
     link.click();
     document.body.removeChild(link);

@@ -5,7 +5,7 @@ import test from 'node:test';
 /** @param {string} relativePath */
 const read = (relativePath) => fs.readFileSync(new URL(`../${relativePath}`, import.meta.url), 'utf8');
 
-const mobile = read('NexPlay.mobile.html');
+const mobile = read('Nagic.mobile.html');
 const app = read('ios/NexPlay/NexPlay/NexPlayApp.swift');
 const contentView = read('ios/NexPlay/NexPlay/ContentView.swift');
 const webView = read('ios/NexPlay/NexPlay/NexPlayWebView.swift');
@@ -41,7 +41,7 @@ test('iOS build bundles every local dependency used by the mobile shell', () => 
         assert.match(project, new RegExp(`\\$\\(SRCROOT\\)/\\.\\./\\.\\./${path}`));
         assert.match(project, new RegExp(`for item in [^;]*\\b${path}\\b`));
     }
-    assert.match(project, /NexPlay\.mobile\.html/);
+    assert.match(project, /Nagic\.mobile\.html/);
 });
 
 test('iPhone shell loads fonts, icons, and charts from the bundle rather than a CDN', () => {
@@ -66,7 +66,7 @@ test('no provider API key is baked into a publicly served source file', () => {
     // The web build serves js/ verbatim, so a committed key is world-readable
     // the moment the site deploys. Keys belong in Settings > Online Music.
     const googleApiKey = /AIza[0-9A-Za-z_-]{30,}/;
-    for (const source of ['js/legacy/runtime-config.js', 'NexPlay.mobile.html', 'index.html']) {
+    for (const source of ['js/legacy/runtime-config.js', 'Nagic.mobile.html', 'index.html']) {
         assert.doesNotMatch(read(source), googleApiKey, `${source} must not contain an API key`);
     }
     assert.match(read('js/legacy/runtime-config.js'), /const YOUTUBE_DATA_API_KEY = '';/);

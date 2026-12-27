@@ -47,14 +47,14 @@ struct ContentView: View {
 
     private var overlayContent: (title: String, message: String, showsRetry: Bool)? {
         if let pageError {
-            return ("NexPlay could not load", pageError, true)
+            return ("Nagic could not load", pageError, true)
         }
 
         switch model.state {
         case .idle, .starting:
-            return ("Starting NexPlay", "Preparing the local media workspace.", false)
+            return ("Starting Nagic", "Preparing the local media workspace.", false)
         case .running:
-            return isPageLoading ? ("Loading NexPlay", "Opening the iPhone interface.", false) : nil
+            return isPageLoading ? ("Loading Nagic", "Opening the iPhone interface.", false) : nil
         case let .failed(title, message):
             return (title, message, true)
         }

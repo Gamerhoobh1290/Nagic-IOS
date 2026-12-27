@@ -1,8 +1,8 @@
 {
-  "name": "NexPlay",
-  "short_name": "NexPlay",
-  "description": "NexPlay mobile media workspace",
-  "start_url": "./NexPlay.mobile.html",
+  "name": "Nagic",
+  "short_name": "Nagic",
+  "description": "Nagic mobile media workspace",
+  "start_url": "./Nagic.mobile.html",
   "scope": "./",
   "icons": [
     {

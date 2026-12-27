@@ -14,6 +14,6 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "NexPlayAndroid"
+rootProject.name = "NagicAndroid"
 include(":app")
 

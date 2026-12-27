@@ -131,7 +131,7 @@ internal object NexPlayAndroidBridgeScripts {
               trackId: String((track && track.id) || ''),
               title: String((track && track.title) || ''),
               artist: String((track && track.artist) || ''),
-              album: source === 'online-music' ? 'NexPlay Online' : 'NexPlay',
+              album: source === 'online-music' ? 'Nagic Online' : 'Nagic',
               artworkUrl: String((track && track.cover) || ''),
               isPlaying: !!isPlaying,
               localPlaying: !!localPlaying,

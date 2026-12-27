@@ -1,11 +1,11 @@
 {
   "name": "nexplay-offline-web",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": true,
   "type": "module",
-  "description": "Standalone offline web edition of NexPlay.",
+  "description": "Standalone offline web edition of Nagic.",
   "main": "electron-main.cjs",
-  "author": "NexPlay",
+  "author": "Nagic",
   "scripts": {
     "start": "node ./tools/offline-server.mjs",
     "serve": "node ./tools/offline-server.mjs",
@@ -19,7 +19,7 @@
   },
   "build": {
     "appId": "com.nexplay.offline",
-    "productName": "NexPlay Offline",
+    "productName": "Nagic Offline",
     "directories": {
       "output": "dist-installer"
     },
@@ -49,15 +49,15 @@
       "icon": "assets/nexplay-offline-icon.ico"
     },
     "nsis": {
-      "artifactName": "NexPlay Offline Setup ${version} ${arch}.${ext}",
+      "artifactName": "Nagic Offline Setup ${version} ${arch}.${ext}",
       "oneClick": false,
       "allowToChangeInstallationDirectory": true,
       "createDesktopShortcut": true,
       "createStartMenuShortcut": true,
-      "shortcutName": "NexPlay Offline"
+      "shortcutName": "Nagic Offline"
     },
     "portable": {
-      "artifactName": "NexPlay Offline Portable ${version} ${arch}.${ext}"
+      "artifactName": "Nagic Offline Portable ${version} ${arch}.${ext}"
     }
   }
 }

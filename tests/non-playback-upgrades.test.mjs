@@ -3,7 +3,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 
-const mobileHtml = readFileSync(new URL('../NexPlay.mobile.html', import.meta.url), 'utf8');
+const mobileHtml = readFileSync(new URL('../Nagic.mobile.html', import.meta.url), 'utf8');
 
 function sliceBetween(source, startNeedle, endNeedle) {
     const start = source.indexOf(startNeedle);

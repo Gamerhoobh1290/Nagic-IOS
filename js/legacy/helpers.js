@@ -1,5 +1,5 @@
 /* Legacy shared helpers, storage helpers, route helpers, and private-session utilities.
- * Extracted from NexPlay.html without behavior changes. New code should use js/core, js/ui, and js/features modules. */
+ * Extracted from Nagic.html without behavior changes. New code should use js/core, js/ui, and js/features modules. */
 
 // Basic sanitizers to prevent stored metadata from injecting markup
 function sanitizeText(str = '') {
@@ -31,10 +31,10 @@ function buildTrackCoverPlaceholderCacheKey(track = null) {
     return sanitizeText(track?.id || track?.fingerprint || `${track?.artist || ''}|${track?.title || ''}|${track?.type || ''}`.toLowerCase());
 }
 function buildTrackCoverPlaceholderDataUri(track = null) {
-    const title = sanitizeText(track?.title || 'NexPlay').slice(0, 28).toUpperCase();
+    const title = sanitizeText(track?.title || 'Nagic').slice(0, 28).toUpperCase();
     const artist = sanitizeText(track?.artist || (track?.type === 'video' ? 'Video Track' : 'Audio Track')).slice(0, 28).toUpperCase();
     const kind = track?.type === 'video' ? 'VIDEO' : 'AUDIO';
-    const safeTitle = escapeSvgText(title || 'NEXPLAY');
+    const safeTitle = escapeSvgText(title || 'NAGIC');
     const safeArtist = escapeSvgText(artist || 'TRACK');
     const safeKind = escapeSvgText(kind);
     const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#0f172a"/><stop offset="100%" stop-color="#164e63"/></linearGradient></defs><rect width="600" height="600" fill="url(#g)"/><circle cx="300" cy="250" r="150" fill="rgba(255,255,255,0.08)"/><circle cx="300" cy="250" r="70" fill="rgba(255,255,255,0.16)"/><circle cx="300" cy="250" r="24" fill="rgba(255,255,255,0.48)"/><text x="300" y="465" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="42" font-weight="800" fill="#e2e8f0">${safeTitle}</text><text x="300" y="510" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="600" fill="rgba(226,232,240,0.82)">${safeArtist}</text><text x="300" y="78" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="700" fill="rgba(226,232,240,0.72)" letter-spacing="8">${safeKind}</text></svg>`;
@@ -407,7 +407,7 @@ async function loadPersistedLocalLibraryIndex(options = {}) {
             const result = await nexPlayDesktopBridge.loadLocalLibraryIndex();
             const snapshots = sanitizeStoredLocalLibrary(result?.snapshots || []);
             if (result?.recovered) {
-                announceLocalLibraryPersistenceWarning('NexPlay recovered your library index from its last-known-good backup.');
+                announceLocalLibraryPersistenceWarning('Nagic recovered your library index from its last-known-good backup.');
             } else if (result?.recoveryUnavailable) {
                 announceLocalLibraryPersistenceWarning('The library index is damaged and no valid backup is available. Your media files were not deleted.');
             }
@@ -3382,7 +3382,7 @@ function renderPrivateSessionPage() {
                                     <i data-lucide="shield" class="h-4 w-4"></i>
                                     Private Mode
                                 </div>
-                                <h2 class="mt-4 text-3xl font-black tracking-normal text-white md:text-5xl">NexPlay Vault</h2>
+                                <h2 class="mt-4 text-3xl font-black tracking-normal text-white md:text-5xl">Nagic Vault</h2>
                                 <div class="mt-3 flex flex-wrap gap-2 text-[10px] font-black uppercase tracking-[0.16em] text-stone-300">
                                     <span class="border-l border-rose-200/25 pl-3">${temporaryCount} temp track${temporaryCount === 1 ? '' : 's'}</span>
                                     <span class="border-l border-rose-200/25 pl-3">${searchCount} search result${searchCount === 1 ? '' : 's'}</span>
@@ -4311,7 +4311,7 @@ function renderNotyPadTab() {
                                 <div id="notypad-live-counts" class="space-y-2">${renderNotyPadMetricRows(getNotyPadMetrics(note.text))}</div>
                             </div>
                             <div class="rounded-2xl border border-dashed border-white/10 bg-black/15 px-4 py-4 text-xs leading-6 text-gray-400">
-                                Use this for scratch notes, lyrics planning, playlist ideas, reminders, or quick text you want NexPlay to keep between launches.
+                                Use this for scratch notes, lyrics planning, playlist ideas, reminders, or quick text you want Nagic to keep between launches.
                             </div>
                         </aside>
                     </div>

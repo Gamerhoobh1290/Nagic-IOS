@@ -36,7 +36,7 @@ function Get-NexPlayUninstallEntry {
     $entries = foreach ($path in $registryPaths) {
         Get-ItemProperty -Path $path -ErrorAction SilentlyContinue | Where-Object {
             $displayName = [string](Get-PropValue -InputObject $_ -Name "DisplayName")
-            $displayName -and ($displayName -eq "NexPlay" -or $displayName -like "NexPlay*")
+            $displayName -and $displayName -match '^Nagic(?:\s+\d+(?:\.\d+){1,3})?$'
         }
     }
 
@@ -86,8 +86,8 @@ function Parse-CommandLine {
 try {
     $entry = Get-NexPlayUninstallEntry
     if (-not $entry) {
-        Write-Host "NexPlay uninstall entry was not found on this PC." -ForegroundColor Yellow
-        Write-Host "If NexPlay is portable, just delete its folder/exe."
+        Write-Host "Nagic uninstall entry was not found on this PC." -ForegroundColor Yellow
+        Write-Host "If Nagic is portable, just delete its folder/exe."
         exit 2
     }
 
@@ -101,7 +101,7 @@ try {
     }
 
     if (-not $commandText) {
-        throw "NexPlay uninstall command was not found in registry."
+        throw "Nagic uninstall command was not found in registry."
     }
 
     $parsed = Parse-CommandLine -CommandLine $commandText
@@ -118,13 +118,13 @@ try {
         exit 0
     }
 
-    Write-Host "Starting NexPlay uninstaller..."
+    Write-Host "Starting Nagic uninstaller..."
     if ($arguments) {
         Start-Process -FilePath $filePath -ArgumentList $arguments -Wait
     } else {
         Start-Process -FilePath $filePath -Wait
     }
-    Write-Host "NexPlay uninstall command finished."
+    Write-Host "Nagic uninstall command finished."
     exit 0
 } catch {
     Write-Host ("Uninstall failed: " + $_.Exception.Message) -ForegroundColor Red

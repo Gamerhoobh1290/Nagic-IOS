@@ -1,4 +1,4 @@
-/* NexPlay component styles extracted from the former single-file app. */
+/* Nagic component styles extracted from the former single-file app. */
 
 
 body[data-density="compact"] #nav-container button {
@@ -871,7 +871,7 @@ body[data-density="compact"] #settings-page .holo-panel {
 	        }
 
 
-	        /* --- NEXPLAY VIDEO DNA (videoFsMode) --- */
+	        /* --- NAGIC VIDEO DNA (videoFsMode) --- */
 	        #videoFsModeOverlay {
 	            background:
 	                radial-gradient(circle at 18% 20%, rgba(6, 182, 212, 0.12), transparent 30%),

@@ -2,10 +2,10 @@
 setlocal
 
 set "ROOT=%~dp0"
-set "UPDATER=%ROOT%dist\NexPlay Updater.exe"
+set "UPDATER=%ROOT%dist\Nagic Updater.exe"
 
 if not exist "%UPDATER%" (
-  echo [NexPlay] Updater executable not found:
+  echo [Nagic] Updater executable not found:
   echo %UPDATER%
   exit /b 1
 )

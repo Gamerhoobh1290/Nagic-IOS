@@ -148,7 +148,7 @@ function verifyWebBuild(options = {}) {
     const source = fs.readFileSync(filePath, 'utf8');
     const normalizedRelative = path.relative(outDir, filePath).split(path.sep).join('/');
     if (/node_modules[\\/]/i.test(source)) errors.push(`${normalizedRelative} contains a node_modules runtime reference.`);
-    if (['index.html', 'NexPlay.mobile.html'].includes(normalizedRelative)) {
+    if (['index.html', 'Nagic.mobile.html'].includes(normalizedRelative)) {
       for (const host of remoteUiHosts) {
         if (source.includes(host)) errors.push(`${normalizedRelative} still depends on remote UI host ${host}.`);
       }
@@ -189,9 +189,9 @@ function verifyWebBuild(options = {}) {
 
   const fileCount = verifyManifest(outDir, errors);
   if (errors.length) {
-    throw new Error(`NexPlay web build verification failed:\n- ${errors.join('\n- ')}`);
+    throw new Error(`Nagic web build verification failed:\n- ${errors.join('\n- ')}`);
   }
-  if (!options.quiet) console.log(`NexPlay web build verified: ${fileCount} files, all local references and checksums valid.`);
+  if (!options.quiet) console.log(`Nagic web build verified: ${fileCount} files, all local references and checksums valid.`);
   return { outDir, fileCount };
 }
 

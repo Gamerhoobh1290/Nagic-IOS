@@ -6,8 +6,10 @@ const outDir = path.join(root, 'output', 'nexplay-iphone-site');
 
 const requiredItems = [
   'index.html',
-  'NexPlay.mobile.html',
+  'Nagic.mobile.html',
+  'Nagic.html',
   'NexPlay.html',
+  'NexPlay.mobile.html',
   '404.html',
   'manifest.webmanifest',
   'manifest.iphone.webmanifest',
@@ -49,4 +51,4 @@ for (const item of requiredItems) {
   copyItem(item);
 }
 
-console.log(`NexPlay iPhone site staged at ${outDir}`);
+console.log(`Nagic iPhone site staged at ${outDir}`);

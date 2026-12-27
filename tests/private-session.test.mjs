@@ -65,7 +65,7 @@ test('private session renders vault status without duplicate inline playback con
     assert.doesNotMatch(html, /private-player-progress-fill/);
     assert.match(html, /function togglePrivateSessionPlayerPlayback\(\)/);
     assert.match(html, /function seekPrivateSessionPlayerTo\(rawValue = 0\)/);
-    assert.match(html, /NexPlay Vault/);
+    assert.match(html, /Nagic Vault/);
 });
 
 test('private online mode mirrors safe online browsing and queue controls only', () => {

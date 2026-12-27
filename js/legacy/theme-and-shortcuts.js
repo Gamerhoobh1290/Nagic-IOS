@@ -1,5 +1,5 @@
 /* Legacy accent, visual style, shortcut, and crossfade configuration.
- * Extracted from NexPlay.html without behavior changes. New code should use js/core, js/ui, and js/features modules. */
+ * Extracted from Nagic.html without behavior changes. New code should use js/core, js/ui, and js/features modules. */
 
 // --- ACCENT COLOR & VISUALIZER STYLE ---
 /**
@@ -891,7 +891,7 @@ function normalizeCommandPaletteText(value = '') {
 function getCommandPaletteContextConfig(context = state.commandPaletteContext) {
     const defaults = {
         title: 'Command Palette',
-        subtitle: 'Jump through NexPlay actions, views, and tracks.',
+        subtitle: 'Jump through Nagic actions, views, and tracks.',
         placeholder: 'Search commands, tabs, or tracks...'
     };
     if (!context || !context.kind) return defaults;
@@ -903,7 +903,7 @@ function getCommandPaletteContextConfig(context = state.commandPaletteContext) {
         return {
             title: 'Track Actions',
             subtitle,
-            placeholder: 'Search track actions or NexPlay commands...'
+            placeholder: 'Search track actions or Nagic commands...'
         };
     }
     if (context.kind === 'selection') {
@@ -911,7 +911,7 @@ function getCommandPaletteContextConfig(context = state.commandPaletteContext) {
         return {
             title: 'Selection Actions',
             subtitle: `${count} track${count === 1 ? '' : 's'} selected`,
-            placeholder: 'Search selection actions or NexPlay commands...'
+            placeholder: 'Search selection actions or Nagic commands...'
         };
     }
     if (context.kind === 'library') {
@@ -919,7 +919,7 @@ function getCommandPaletteContextConfig(context = state.commandPaletteContext) {
         return {
             title: 'Library Actions',
             subtitle: activeTab ? `${activeTab.l} shortcuts for the current view` : 'Right-click shortcuts for the current view',
-            placeholder: 'Search library actions or NexPlay commands...'
+            placeholder: 'Search library actions or Nagic commands...'
         };
     }
     return defaults;

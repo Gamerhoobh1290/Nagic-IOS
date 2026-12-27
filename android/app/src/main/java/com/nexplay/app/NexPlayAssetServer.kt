@@ -23,7 +23,7 @@ import java.util.concurrent.atomic.AtomicBoolean
 private const val TAG = "NexPlayAssetServer"
 private const val LOOPBACK_HOST = "127.0.0.1"
 private const val LOOPBACK_PORT = 5000
-private const val HOME_PATH = "/NexPlay.mobile.html"
+private const val HOME_PATH = "/Nagic.mobile.html"
 private const val HEALTH_PATH = "/__nexplay_health"
 
 sealed interface AssetServerState {
@@ -59,13 +59,13 @@ class NexPlayAssetServerManager {
         } catch (bindException: BindException) {
             state = AssetServerState.Failed(
                 title = "Port 5000 Unavailable",
-                message = "NexPlay could not bind http://localhost:$LOOPBACK_PORT/ because that port is already in use. Close the conflicting process and tap Retry."
+                message = "Nagic could not bind http://localhost:$LOOPBACK_PORT/ because that port is already in use. Close the conflicting process and tap Retry."
             )
         } catch (error: Exception) {
             Log.e(TAG, "Unable to start loopback asset server", error)
             state = AssetServerState.Failed(
                 title = "Local Server Failed",
-                message = error.message ?: "NexPlay could not start the embedded localhost server."
+                message = error.message ?: "Nagic could not start the embedded localhost server."
             )
         }
 

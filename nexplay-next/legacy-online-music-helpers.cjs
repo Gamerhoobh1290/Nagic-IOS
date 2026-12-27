@@ -408,7 +408,7 @@
             ? 'quotaExceeded'
             : (isMissingKey ? (isRefererBlocked ? 'apiKeyRefererBlocked' : 'apiKeyInvalid') : 'requestFailed');
         const userMessage = isQuota
-            ? 'YouTube discovery is temporarily unavailable because the current API key is over quota. NexPlay will keep using catalog providers and try YouTube again later.'
+            ? 'YouTube discovery is temporarily unavailable because the current API key is over quota. Nagic will keep using catalog providers and try YouTube again later.'
             : (isMissingKey
                 ? (isRefererBlocked
                     ? 'The configured YouTube API key does not allow requests from this app origin. Update the key restrictions in Settings to restore YouTube discovery.'

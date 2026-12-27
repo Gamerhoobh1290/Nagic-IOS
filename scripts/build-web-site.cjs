@@ -16,15 +16,19 @@ const criticalRootFiles = new Set([
   'index.html',
   'manifest.iphone.webmanifest',
   'manifest.webmanifest',
+  'Nagic.html',
   'NexPlay.html',
   'NexPlay.mobile.html',
+  'Nagic.mobile.html',
   'nexplay-icon-brand.png',
 ]);
 
 const requiredItems = Object.freeze([
   'index.html',
-  'NexPlay.mobile.html',
+  'Nagic.mobile.html',
+  'Nagic.html',
   'NexPlay.html',
+  'NexPlay.mobile.html',
   '404.html',
   'manifest.webmanifest',
   'manifest.iphone.webmanifest',
@@ -101,7 +105,7 @@ function rewriteStagedDesktopWeb(outDir) {
       "        if (!('serviceWorker' in navigator)) return;",
       "        window.addEventListener('load', () => {",
       "          navigator.serviceWorker.register('./sw.js').catch((error) => {",
-      "            console.warn('[NexPlay] Offline support could not start.', error);",
+      "            console.warn('[Nagic] Offline support could not start.', error);",
       '          });',
       '        }, { once: true });',
       '      })();',
@@ -195,7 +199,7 @@ function writeBuildManifest(outDir) {
   }
   const manifest = {
     schemaVersion: 1,
-    app: 'NexPlay Web',
+    app: 'Nagic Web',
     version: String(packageMetadata.version || ''),
     files,
   };
@@ -214,7 +218,7 @@ function buildWebSite(options = {}) {
   stageWebServiceWorker(outDir);
   const manifest = writeBuildManifest(outDir);
   if (!options.quiet) {
-    console.log(`NexPlay web site staged at ${outDir}`);
+    console.log(`Nagic web site staged at ${outDir}`);
     console.log(`Verified manifest created for ${Object.keys(manifest.files).length} files.`);
   }
   return { outDir, manifest };

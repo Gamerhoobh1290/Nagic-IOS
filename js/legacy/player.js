@@ -1,5 +1,5 @@
 /* Legacy playback loading, media-session sync, and transport logic.
- * Extracted from NexPlay.html without behavior changes. New code should use js/core, js/ui, and js/features modules. */
+ * Extracted from Nagic.html without behavior changes. New code should use js/core, js/ui, and js/features modules. */
 
 // --- PLAYBACK ---
 	        function shouldIgnoreTrackSwitchRequest(id, options = {}) {

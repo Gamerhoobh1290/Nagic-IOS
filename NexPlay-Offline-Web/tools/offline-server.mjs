@@ -88,6 +88,6 @@ const server = createServer(async (request, response) => {
 });
 
 server.listen(port, host, () => {
-    console.log(`NexPlay Offline Web is running at http://${host}:${port}/`);
+    console.log(`Nagic Offline Web is running at http://${host}:${port}/`);
     console.log(`Serving only local files from ${root}`);
 });

@@ -763,7 +763,7 @@ function registerBuiltinPlugins(pluginRegistry) {
                 keywords: ['help', 'features', 'status'],
                 run: () => {
                     const message = [
-                        'NexPlay Next: modules, sync, automation, command palette, macro recorder, smart search, plugins, observability, PWA shell.'
+                        'Nagic Next: modules, sync, automation, command palette, macro recorder, smart search, plugins, observability, PWA shell.'
                     ].join(' ');
                     if (typeof window.showToast === 'function') window.showToast(message, 'info');
                 }

@@ -1,4 +1,4 @@
-# NexPlay Next Layer
+# Nagic Next Layer
 
 This folder contains the incremental migration layer for the legacy `NexPlay.html` application.
 

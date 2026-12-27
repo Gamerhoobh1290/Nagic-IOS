@@ -11,7 +11,7 @@ const expression = Buffer.from(encodedExpression, 'base64').toString('utf8');
 const targets = await fetch(`http://127.0.0.1:${debugPort}/json`).then((response) => response.json());
 const page = targets.find((target) => target.type === 'page' && String(target.url || '').startsWith('http://localhost:5000/'));
 if (!page?.webSocketDebuggerUrl) {
-    throw new Error(`The NexPlay desktop page was not found on port ${debugPort}.`);
+    throw new Error(`The Nagic desktop page was not found on port ${debugPort}.`);
 }
 
 const socket = new WebSocket(page.webSocketDebuggerUrl);

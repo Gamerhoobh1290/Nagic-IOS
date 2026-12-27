@@ -44,7 +44,7 @@ function localIPv4Addresses() {
 
 function safeFilePath(urlPath) {
   const decodedPath = decodeURIComponent(urlPath || '/');
-  const normalizedPath = decodedPath === '/' ? '/NexPlay.mobile.html' : decodedPath;
+  const normalizedPath = decodedPath === '/' ? '/Nagic.mobile.html' : decodedPath;
   const relativePath = normalizedPath.replace(/^\/+/, '');
   const filePath = path.resolve(root, relativePath);
 
@@ -119,10 +119,10 @@ server.on('error', (error) => {
 });
 
 server.listen(port, host, () => {
-  console.log('NexPlay iPhone test server is running.');
-  console.log(`Local:   http://localhost:${port}/NexPlay.mobile.html`);
+  console.log('Nagic iPhone test server is running.');
+  console.log(`Local:   http://localhost:${port}/Nagic.mobile.html`);
   for (const address of localIPv4Addresses()) {
-    console.log(`iPhone:  http://${address}:${port}/NexPlay.mobile.html`);
+    console.log(`iPhone:  http://${address}:${port}/Nagic.mobile.html`);
   }
   console.log('');
   console.log('Keep this window open while testing on your iPhone.');

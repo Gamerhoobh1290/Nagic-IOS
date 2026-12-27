@@ -1,5 +1,5 @@
 /* Legacy settings, enhanced controls, and video experience logic.
- * Extracted from NexPlay.html without behavior changes. New code should use js/core, js/ui, and js/features modules. */
+ * Extracted from Nagic.html without behavior changes. New code should use js/core, js/ui, and js/features modules. */
 
 // --- NEW FEATURES ---
 function setSpeed(val) {
@@ -694,24 +694,24 @@ function renderResumeManagerRows() {
 }
 
 const SETTINGS_HELP_TEXT = Object.freeze({
-    themeMode: 'Choose how NexPlay looks overall. Dark is easier in dim rooms, Light is brighter in daylight, and System follows your device setting automatically.',
+    themeMode: 'Choose how Nagic looks overall. Dark is easier in dim rooms, Light is brighter in daylight, and System follows your device setting automatically.',
     density: 'Changes how roomy or compact the layout feels. Cozy leaves more breathing room, while Compact fits more controls and tracks on screen.',
     defaultViewMode: 'Choose how your library usually appears when a track list opens. List is easier to scan quickly, while Grid gives artwork more space.',
-    defaultStartTab: 'Pick the section NexPlay opens to when the app starts so you land where you normally begin.',
+    defaultStartTab: 'Pick the section Nagic opens to when the app starts so you land where you normally begin.',
     sidebarWidth: 'Makes the left navigation panel narrower or wider. A wider sidebar is easier to read; a narrower one gives more room to your library.',
     visualizerIntensity: 'Controls how strong the visual motion and audio-reactive effects feel. Higher values look more energetic, lower values feel calmer.',
     reducedMotion: 'Turns down most animations and hover movement. This can make the interface feel steadier and more comfortable if motion is distracting.',
     autoplayOnTrackClick: 'When this is on, selecting a track starts playback right away. When it is off, the track loads first and waits for you to press play.',
-    seekStepSeconds: 'Sets how far NexPlay jumps when you use skip or seek controls. Larger values move faster through a track, smaller values feel more precise.',
+    seekStepSeconds: 'Sets how far Nagic jumps when you use skip or seek controls. Larger values move faster through a track, smaller values feel more precise.',
     speedAudio: 'Sets the normal playback speed for songs, podcasts, and other audio files. A value of 1.00x means the sound plays at its natural speed.',
     speedVideo: 'Sets the normal playback speed for videos. This is useful if you usually watch a little faster or slower than normal.',
     skipIntroSeconds: 'Automatically moves past the first part of playback by this amount. Helpful for long intros, spoken lead-ins, or empty silence at the start.',
     skipOutroSeconds: 'Leaves the last part of playback early by this amount. Helpful for long fade-outs, credits, or silence at the end of a file.',
-    pauseWhenHidden: 'Pauses playback when NexPlay is no longer the active tab or window. This helps prevent audio or video from continuing in the background by accident.',
+    pauseWhenHidden: 'Pauses playback when Nagic is no longer the active tab or window. This helps prevent audio or video from continuing in the background by accident.',
     localResume: 'Remembers where you stopped in imported files so you can continue later instead of finding your place again.',
     onlineResume: 'Remembers where you stopped in pasted direct links and embedded online videos. YouTube music search results always restart when you switch tracks.',
     minimumDurationSeconds: 'Only saves a resume point for media longer than this amount. Short clips usually do not need a saved place.',
-    historyLimit: 'Controls how many recently played items NexPlay keeps in your history list before older ones drop off.',
+    historyLimit: 'Controls how many recently played items Nagic keeps in your history list before older ones drop off.',
     privateSessionLaunch: 'Opens the dedicated private-session workspace. Items imported or searched there stay temporary and are cleared when you leave the page.',
     rememberPerVideoAdjustments: 'Saves video tuning like brightness, contrast, and sharpness for each individual video so each one can keep its own look.',
     fullscreenBehavior: 'Choose what happens when you open a video. Manual stays in the standard view, Immersive opens the larger cinematic view, and Immersive + Fullscreen also asks the browser for fullscreen.',
@@ -722,7 +722,7 @@ const SETTINGS_HELP_TEXT = Object.freeze({
     favoriteWeight: 'Tells Smart Auto-Queue how strongly it should favor tracks you marked as favorites. Higher values bring favorites forward more often.',
     recencyWeight: 'Tells Smart Auto-Queue how much recent activity should matter. Higher values make newer or more recently touched tracks show up more often.',
     sameArtistPenalty: 'Reduces back-to-back picks from the same artist. Higher values create more variety between artists.',
-    tagAffinityWeight: 'Gives more weight to matching tags and similar moods when NexPlay builds an automatic queue.',
+    tagAffinityWeight: 'Gives more weight to matching tags and similar moods when Nagic builds an automatic queue.',
     longFormBias: 'Moves automatic queues toward shorter or longer content. Negative values lean shorter, while positive values lean longer.',
     storyModeAggression: 'Controls how strongly Story Mode shapes a queue from warmup to peak to cooldown. Higher values make the progression feel more dramatic.'
 });
@@ -732,7 +732,7 @@ const SETTINGS_PROFILES = Object.freeze((() => {
         default: {
             id: 'default',
             label: 'Default',
-            helpText: 'Resets playback, appearance, resume, queue, and video behavior to NexPlay\u2019s original balanced defaults.',
+            helpText: 'Resets playback, appearance, resume, queue, and video behavior to Nagic\u2019s original balanced defaults.',
             scenePackId: DEFAULT_SCENE_PACK,
             enableScenePacks: false,
             settingsPatch: {
@@ -847,7 +847,7 @@ const SETTINGS_PROFILES = Object.freeze((() => {
 const HYPERION_PRESET_SUMMARIES = Object.freeze({
     default: {
         label: 'Default',
-        summary: 'Balanced NexPlay defaults for everyday listening.',
+        summary: 'Balanced Nagic defaults for everyday listening.',
         changes: [
             'Restores balanced playback',
             'Returns appearance to the familiar default',
@@ -936,7 +936,7 @@ function getHyperionPresetSummary(presetId) {
     }, {
         id: '',
         label: 'Profile',
-        summary: 'Applies a NexPlay profile.',
+        summary: 'Applies a Nagic profile.',
         changes: []
     });
 }
@@ -1045,7 +1045,7 @@ function applySettingsProfile(profileId) {
         reportHyperionIssue('settings-profile', 'apply', error, {
             profileId: safeProfileId,
             userFacing: true,
-            userMessage: 'That profile could not be applied. NexPlay kept your session running.',
+            userMessage: 'That profile could not be applied. Nagic kept your session running.',
             toastType: 'error'
         });
         return false;
@@ -1419,7 +1419,7 @@ function renderSettingsTab() {
                 <div>
                     <div class="performance-preset-settings-kicker">This PC</div>
                     <h3>Performance preset</h3>
-                    <p>Choose how much visual work NexPlay uses. Playback, tools, and features stay exactly the same.</p>
+                    <p>Choose how much visual work Nagic uses. Playback, tools, and features stay exactly the same.</p>
                 </div>
                 <div class="performance-preset-live-status">
                     <span>${escapeHtml(selectedPerformanceLabel)}</span>
@@ -1741,7 +1741,7 @@ function renderSettingsTab() {
                             </div>
                         </div>
                     ` : `
-                        <div class="rounded-xl border border-dashed border-white/10 px-3 py-4 text-xs text-gray-500">Watch folders stay read-only on the web build. NexPlay remembers ${watchedFolders.length} saved folder${watchedFolders.length === 1 ? '' : 's'} from desktop sessions, but only the Electron app can scan or sync them.</div>
+                        <div class="rounded-xl border border-dashed border-white/10 px-3 py-4 text-xs text-gray-500">Watch folders stay read-only on the web build. Nagic remembers ${watchedFolders.length} saved folder${watchedFolders.length === 1 ? '' : 's'} from desktop sessions, but only the Electron app can scan or sync them.</div>
                     `}
                 </div>
             </div>
@@ -1956,7 +1956,7 @@ function getEmptyStateConfig() {
         case 'history':
             return {
                 title: 'No history yet',
-                subtitle: 'Play a track once and NexPlay will remember it here.',
+                subtitle: 'Play a track once and Nagic will remember it here.',
                 primaryActionLabel: 'Open Library',
                 primaryAction: goLibrary
             };
@@ -1979,7 +1979,7 @@ function getEmptyStateConfig() {
         case 'videos':
             return {
                 title: 'No videos in this view',
-                subtitle: 'Import local video files like MP4, WebM, MOV, or MKV if you want them in NexPlay too.',
+                subtitle: 'Import local video files like MP4, WebM, MOV, or MKV if you want them in Nagic too.',
                 primaryActionLabel: 'Import Media',
                 primaryAction: importSongs,
                 secondaryActionLabel: 'Open Library',

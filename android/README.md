@@ -1,6 +1,6 @@
-# NexPlay Android
+# Nagic Android
 
-This Android Studio project wraps the existing NexPlay web app in a native
+This Android Studio project wraps the existing Nagic web app in a native
 `WebView` and serves the bundled site from `http://localhost:5000/`.
 
 ## Prerequisites

@@ -52,7 +52,7 @@ async function initializeModules() {
 
 async function bootLegacyRuntime() {
     if (typeof window.init !== 'function') {
-        throw new Error('Legacy NexPlay init() was not registered.');
+        throw new Error('Legacy Nagic init() was not registered.');
     }
     await window.init();
 }
@@ -67,7 +67,7 @@ boot().catch((error) => {
     captureModuleError('app', error);
     try {
         if (typeof window.showToast === 'function') {
-            window.showToast(error?.message || 'NexPlay failed to initialize.', 'error');
+            window.showToast(error?.message || 'Nagic failed to initialize.', 'error');
         }
     } catch (_) {}
 });

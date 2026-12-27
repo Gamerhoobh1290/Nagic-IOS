@@ -1,7 +1,7 @@
 (function bootNexPlayOfflineEdition() {
     'use strict';
 
-    const REMOTE_BLOCK_MESSAGE = 'NexPlay Offline only allows trusted cover and lyrics lookups when you are online.';
+    const REMOTE_BLOCK_MESSAGE = 'Nagic Offline only allows trusted cover and lyrics lookups when you are online.';
     const METADATA_OFFLINE_MESSAGE = 'That cover or lyrics lookup is not cached yet. Connect once to save it for offline use.';
     const METADATA_CACHE_NAME = 'nexplay-offline-metadata-v1';
     const OFFLINE_TABS = new Set(['online-videos', 'online-music']);
@@ -125,7 +125,7 @@
             detail: { apiName, url }
         }));
         if (!quiet) {
-            console.warn(`[NexPlay Offline] Blocked ${apiName}: ${url}`);
+            console.warn(`[Nagic Offline] Blocked ${apiName}: ${url}`);
             showOfflineNotice(message);
         }
     }
@@ -180,12 +180,12 @@
                 const cached = await readCachedMetadata(input);
                 if (cached) return cached;
                 emitBlocked(input, 'fetch', METADATA_OFFLINE_MESSAGE);
-                throw new TypeError('NexPlay Offline has no cached metadata response for this request.');
+                throw new TypeError('Nagic Offline has no cached metadata response for this request.');
             }
 
             if (!isAllowedUrl(input)) {
                 emitBlocked(input, 'fetch');
-                return Promise.reject(new TypeError('NexPlay Offline blocked a network request.'));
+                return Promise.reject(new TypeError('Nagic Offline blocked a network request.'));
             }
             return nativeFetch(input, init);
         };
@@ -196,7 +196,7 @@
         window.XMLHttpRequest.prototype.open = function offlineXhrOpen(method, url) {
             if (!isAllowedUrl(url)) {
                 emitBlocked(url, 'XMLHttpRequest');
-                throw new TypeError('NexPlay Offline blocked a network request.');
+                throw new TypeError('Nagic Offline blocked a network request.');
             }
             return nativeOpen.apply(this, arguments);
         };

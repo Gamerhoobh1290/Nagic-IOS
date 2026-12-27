@@ -1,5 +1,5 @@
 /* Legacy smart playlist rendering, filtering, utilities, and playback helpers.
- * Extracted from NexPlay.html without behavior changes. New code should use js/core, js/ui, and js/features modules. */
+ * Extracted from Nagic.html without behavior changes. New code should use js/core, js/ui, and js/features modules. */
 
 /**
  * Render the Smart Playlists view.  When no smartFilter is selected, displays a list
@@ -856,7 +856,7 @@ function updateMediaSession(track, coverUrl) {
     navigator.mediaSession.metadata = new MediaMetadata({
         title: track.title || 'Unknown',
         artist: track.artist || 'Unknown',
-        album: 'NexPlay',
+        album: 'Nagic',
         artwork: art
     });
     updateMediaPositionState(true);

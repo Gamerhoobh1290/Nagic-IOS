@@ -1,5 +1,5 @@
 /* Legacy modals, delete/undo flows, progress updates, navigation, and display modes.
- * Extracted from NexPlay.html without behavior changes. New code should use js/core, js/ui, and js/features modules. */
+ * Extracted from Nagic.html without behavior changes. New code should use js/core, js/ui, and js/features modules. */
 
 // --- METADATA EDITOR FUNCTIONS ---
 function openEditModal(id) {
@@ -260,7 +260,7 @@ function applyDeletion(ids = []) {
             state.isPlaying = false;
             resetProgressUI();
             document.getElementById('mini-title').innerText = "Standby";
-            document.getElementById('mini-artist').innerText = "NexPlay OS";
+            document.getElementById('mini-artist').innerText = "Nagic OS";
             document.getElementById('mini-cover').src = "";
             document.getElementById('mini-cover').classList.add('hidden');
             updatePlayIcons();

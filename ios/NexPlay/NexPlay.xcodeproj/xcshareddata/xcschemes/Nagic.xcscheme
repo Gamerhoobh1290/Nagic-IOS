@@ -16,8 +16,8 @@
             <BuildableReference
                BuildableIdentifier = "primary"
                BlueprintIdentifier = "A10000000000000000000030"
-               BuildableName = "NexPlay.app"
-               BlueprintName = "NexPlay"
+               BuildableName = "Nagic.app"
+               BlueprintName = "Nagic"
                ReferencedContainer = "container:NexPlay.xcodeproj">
             </BuildableReference>
          </BuildActionEntry>
@@ -44,8 +44,8 @@
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "A10000000000000000000030"
-            BuildableName = "NexPlay.app"
-            BlueprintName = "NexPlay"
+            BuildableName = "Nagic.app"
+            BlueprintName = "Nagic"
             ReferencedContainer = "container:NexPlay.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>
@@ -61,8 +61,8 @@
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "A10000000000000000000030"
-            BuildableName = "NexPlay.app"
-            BlueprintName = "NexPlay"
+            BuildableName = "Nagic.app"
+            BlueprintName = "Nagic"
             ReferencedContainer = "container:NexPlay.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>

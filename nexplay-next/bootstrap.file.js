@@ -92,7 +92,7 @@
             actionRegistry: actionRegistry
         };
 
-        notify('NexPlay Next loaded in file mode.', 'info');
+        notify('Nagic Next loaded in file mode.', 'info');
     }
 
     /** @type {(...args: any[]) => any} */

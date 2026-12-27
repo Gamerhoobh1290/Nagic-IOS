@@ -51,14 +51,14 @@ internal static class SafetyTestProgram
 
     private static void InstalledProductDiscoveryIsExact()
     {
-        Equal(true, (bool)Invoke("IsExactInstalledProductName", "NexPlay")!, "exact NexPlay product name");
-        Equal(true, (bool)Invoke("IsExactInstalledProductName", "  nexplay  ")!, "trimmed NexPlay product name");
-        Equal(true, (bool)Invoke("IsExactInstalledProductName", "NexPlay 2.0.2")!, "installed desktop version-suffixed product name");
-        Equal(true, (bool)Invoke("IsExactInstalledProductName", "NexPlay 2.0.8.1")!, "four-part desktop version product name");
-        Equal(false, (bool)Invoke("IsExactInstalledProductName", "NexPlay Offline")!, "offline product exclusion");
-        Equal(false, (bool)Invoke("IsExactInstalledProductName", "NexPlay Offline 2.0.2")!, "versioned offline product exclusion");
-        Equal(false, (bool)Invoke("IsExactInstalledProductName", "NexPlay Updater")!, "updater product exclusion");
-        Equal(false, (bool)Invoke("IsExactInstalledProductName", "NexPlay Beta 2.0.8")!, "non-desktop product exclusion");
+        Equal(true, (bool)Invoke("IsExactInstalledProductName", "Nagic")!, "exact Nagic product name");
+        Equal(true, (bool)Invoke("IsExactInstalledProductName", "  nexplay  ")!, "trimmed Nagic product name");
+        Equal(true, (bool)Invoke("IsExactInstalledProductName", "Nagic 2.0.2")!, "installed desktop version-suffixed product name");
+        Equal(true, (bool)Invoke("IsExactInstalledProductName", "Nagic 2.0.8.1")!, "four-part desktop version product name");
+        Equal(false, (bool)Invoke("IsExactInstalledProductName", "Nagic Offline")!, "offline product exclusion");
+        Equal(false, (bool)Invoke("IsExactInstalledProductName", "Nagic Offline 2.0.2")!, "versioned offline product exclusion");
+        Equal(false, (bool)Invoke("IsExactInstalledProductName", "Nagic Updater")!, "updater product exclusion");
+        Equal(false, (bool)Invoke("IsExactInstalledProductName", "Nagic Beta 2.0.8")!, "non-desktop product exclusion");
     }
 
     private static void SafeRelativePathsRejectEscapes()
@@ -187,19 +187,19 @@ internal static class SafetyTestProgram
     {
         using var scope = new TemporaryDirectory();
         var install = Directory.CreateDirectory(Path.Combine(scope.Path, "install")).FullName;
-        File.WriteAllText(Path.Combine(install, "NexPlay.exe"), "old executable");
+        File.WriteAllText(Path.Combine(install, "Nagic.exe"), "old executable");
         Directory.CreateDirectory(Path.Combine(install, "resources"));
         File.WriteAllText(Path.Combine(install, "resources", "app.asar"), "old asar");
 
         var rollback = (string)Invoke("CreateRollbackBackup", install)!;
         try
         {
-            File.WriteAllText(Path.Combine(install, "NexPlay.exe"), "new executable");
+            File.WriteAllText(Path.Combine(install, "Nagic.exe"), "new executable");
             File.Delete(Path.Combine(install, "resources", "app.asar"));
             File.WriteAllText(Path.Combine(install, "new-file.txt"), "new");
             Invoke("RestoreRollbackBackup", rollback, install);
 
-            Equal("old executable", File.ReadAllText(Path.Combine(install, "NexPlay.exe")), "restored executable");
+            Equal("old executable", File.ReadAllText(Path.Combine(install, "Nagic.exe")), "restored executable");
             Equal("old asar", File.ReadAllText(Path.Combine(install, "resources", "app.asar")), "restored app.asar");
             True(!File.Exists(Path.Combine(install, "new-file.txt")), "rollback left a new update file behind");
         }
@@ -212,12 +212,12 @@ internal static class SafetyTestProgram
     private static void FailedRollbackPreservesRecoveryBackup()
     {
         var rollback = (string)Invoke("CreateSecureWorkingDirectory", "rollback-preservation-test")!;
-        File.WriteAllText(Path.Combine(rollback, "NexPlay.exe"), "recoverable");
+        File.WriteAllText(Path.Combine(rollback, "Nagic.exe"), "recoverable");
         try
         {
             Invoke("CleanupRollbackBackup", rollback, true);
             True(Directory.Exists(rollback), "a failed rollback deleted its only recovery backup");
-            Equal("recoverable", File.ReadAllText(Path.Combine(rollback, "NexPlay.exe")), "preserved recovery backup");
+            Equal("recoverable", File.ReadAllText(Path.Combine(rollback, "Nagic.exe")), "preserved recovery backup");
         }
         finally
         {
@@ -229,13 +229,13 @@ internal static class SafetyTestProgram
     {
         using var scope = new TemporaryDirectory();
         var install = Directory.CreateDirectory(Path.Combine(scope.Path, "install")).FullName;
-        File.WriteAllText(Path.Combine(install, "NexPlay.exe"), "old executable");
+        File.WriteAllText(Path.Combine(install, "Nagic.exe"), "old executable");
         Directory.CreateDirectory(Path.Combine(install, "resources"));
         File.WriteAllText(Path.Combine(install, "resources", "app.asar"), "old asar");
 
         var transaction = (UpdateTransactionContext)Invoke("BeginUpdateTransaction", install, false)!;
         Invoke("SetUpdateTransactionState", transaction, "applying");
-        File.WriteAllText(Path.Combine(install, "NexPlay.exe"), "partially updated executable");
+        File.WriteAllText(Path.Combine(install, "Nagic.exe"), "partially updated executable");
         File.Delete(Path.Combine(install, "resources", "app.asar"));
         File.WriteAllText(Path.Combine(install, "new-only.txt"), "partial");
 
@@ -245,7 +245,7 @@ internal static class SafetyTestProgram
         var options = UpdaterOptions.Parse(new[] { "--silent", "--no-ui", "--no-relaunch" });
         Equal(true, (bool)Invoke("RecoverOrphanedUpdateTransactions", install, options, null)!, "orphan recovery result");
 
-        Equal("old executable", File.ReadAllText(Path.Combine(install, "NexPlay.exe")), "recovered executable");
+        Equal("old executable", File.ReadAllText(Path.Combine(install, "Nagic.exe")), "recovered executable");
         Equal("old asar", File.ReadAllText(Path.Combine(install, "resources", "app.asar")), "recovered app.asar");
         True(!File.Exists(Path.Combine(install, "new-only.txt")), "orphan recovery left a partial update file");
         True(!Directory.Exists(transaction.DirectoryPath), "completed orphan recovery left transaction data behind");
@@ -255,18 +255,18 @@ internal static class SafetyTestProgram
     {
         using var scope = new TemporaryDirectory();
         var install = Directory.CreateDirectory(Path.Combine(scope.Path, "install")).FullName;
-        File.WriteAllText(Path.Combine(install, "NexPlay.exe"), "old executable");
+        File.WriteAllText(Path.Combine(install, "Nagic.exe"), "old executable");
         var transaction = (UpdateTransactionContext)Invoke("BeginUpdateTransaction", install, false)!;
         Invoke("SetUpdateTransactionState", transaction, "applying");
-        File.WriteAllText(Path.Combine(transaction.BackupDirectory, "NexPlay.exe"), "corrupt backup");
-        File.WriteAllText(Path.Combine(install, "NexPlay.exe"), "partial update");
+        File.WriteAllText(Path.Combine(transaction.BackupDirectory, "Nagic.exe"), "corrupt backup");
+        File.WriteAllText(Path.Combine(install, "Nagic.exe"), "partial update");
         var options = UpdaterOptions.Parse(new[] { "--silent", "--no-ui", "--no-relaunch" });
         try
         {
             ExpectUpdaterFailure("RecoverOrphanedUpdateTransactions", install, options, null);
             True(Directory.Exists(transaction.DirectoryPath), "failed recovery deleted its transaction directory");
             True(File.Exists(transaction.JournalPath), "failed recovery deleted its durable journal");
-            Equal("corrupt backup", File.ReadAllText(Path.Combine(transaction.BackupDirectory, "NexPlay.exe")), "failed recovery backup preservation");
+            Equal("corrupt backup", File.ReadAllText(Path.Combine(transaction.BackupDirectory, "Nagic.exe")), "failed recovery backup preservation");
         }
         finally
         {
@@ -303,7 +303,7 @@ internal static class SafetyTestProgram
         });
 
         Equal(0, exitCode, "successful update exit code");
-        Equal("new:NexPlay.exe", File.ReadAllText(Path.Combine(install, "NexPlay.exe")), "committed executable");
+        Equal("new:Nagic.exe", File.ReadAllText(Path.Combine(install, "Nagic.exe")), "committed executable");
         True(File.Exists(Path.Combine(install, ".nexplay-updater-manifest.txt")), "successful update did not write its installed manifest");
         True(File.ReadAllText(Path.Combine(install, ".nexplay-updater-manifest.txt")).Contains("new-only.txt", StringComparison.OrdinalIgnoreCase), "installed manifest omitted a new file");
         var after = Directory.Exists(rollbackRoot)
@@ -331,7 +331,7 @@ internal static class SafetyTestProgram
         });
 
         Equal(1, exitCode, "forced metadata failure exit code");
-        Equal("old:NexPlay.exe", File.ReadAllText(Path.Combine(install, "NexPlay.exe")), "transaction restored old executable");
+        Equal("old:Nagic.exe", File.ReadAllText(Path.Combine(install, "Nagic.exe")), "transaction restored old executable");
         Equal("old:resources/app.asar", File.ReadAllText(Path.Combine(install, "resources", "app.asar")), "transaction restored old app.asar");
         True(!File.Exists(Path.Combine(install, "new-only.txt")), "failed transaction left a new file behind");
         True(Directory.Exists(Path.Combine(install, ".nexplay-updater-manifest.txt")), "failed transaction did not restore the original metadata directory");
@@ -341,7 +341,7 @@ internal static class SafetyTestProgram
     {
         var required = new[]
         {
-            "NexPlay.exe",
+            "Nagic.exe",
             "chrome_100_percent.pak",
             "chrome_200_percent.pak",
             "icudtl.dat",

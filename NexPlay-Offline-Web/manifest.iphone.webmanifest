@@ -1,7 +1,7 @@
 ﻿{
-    "name":  "NexPlay Offline",
-    "short_name":  "NexPlay Offline",
-    "description":  "NexPlay standalone offline mobile web edition",
+    "name":  "Nagic Offline",
+    "short_name":  "Nagic Offline",
+    "description":  "Nagic standalone offline mobile web edition",
     "start_url":  "./NexPlay.mobile.html",
     "scope":  "./",
     "icons":  [

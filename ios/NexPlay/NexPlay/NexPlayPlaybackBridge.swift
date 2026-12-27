@@ -58,7 +58,7 @@ final class NexPlayPlaybackBridge: NSObject {
             }
         } catch {
             #if DEBUG
-            print("NexPlay audio session configuration failed: \(error.localizedDescription)")
+            print("Nagic audio session configuration failed: \(error.localizedDescription)")
             #endif
         }
     }

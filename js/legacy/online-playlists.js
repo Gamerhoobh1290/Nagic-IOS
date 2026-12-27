@@ -1,5 +1,5 @@
 /* Legacy online playlist parsing and playlist recovery helpers.
- * Extracted from NexPlay.html without behavior changes. New code should use js/core, js/ui, and js/features modules. */
+ * Extracted from Nagic.html without behavior changes. New code should use js/core, js/ui, and js/features modules. */
 
 
 /**
@@ -267,7 +267,7 @@ function renderVideoUrlPlayer(source = null) {
     if (!source) {
         const placeholder = document.createElement('div');
         placeholder.className = 'video-url-placeholder';
-        placeholder.textContent = 'Paste a video URL to start watching inside NexPlay.';
+        placeholder.textContent = 'Paste a video URL to start watching inside Nagic.';
         host.appendChild(placeholder);
         return;
     }
@@ -601,7 +601,7 @@ function loadDetectedVideoSource(source, { fromLibrary = false } = {}) {
     const input = document.getElementById('video-url-input');
     if (input) input.value = source.canonicalUrl || source.rawUrl || '';
     if (source.sourceType === 'youtube' && !getSafeAppOrigin()) {
-        updateVideoUrlFeedback('YouTube embeds can fail in local/app mode (Error 153). Open NexPlay on http://localhost:5000/ for inline playback.', 'warn');
+        updateVideoUrlFeedback('YouTube embeds can fail in local/app mode (Error 153). Open Nagic on http://localhost:5000/ for inline playback.', 'warn');
     } else {
         updateVideoUrlFeedback(`Loaded ${source.platformLabel || 'video'} player.`, 'success');
     }
@@ -684,7 +684,7 @@ function saveCurrentVideoUrl(options = {}) {
     persistVideoUrlLibrary();
     persistExtendedStores();
     renderVideoUrlLibrary();
-    updateVideoUrlFeedback('Video link saved to your NexPlay library.', 'success');
+    updateVideoUrlFeedback('Video link saved to your Nagic library.', 'success');
     if (!opts.quiet) showToast('Video link saved.', 'info');
     return entry;
 }
@@ -1747,7 +1747,7 @@ function rememberOnlineMusicPlaybackResolverState(status = 'idle', message = '')
 
 function resetOnlineMusicProviderHealth() {
     updateOnlineMusicProviderHealth(createDefaultOnlineMusicState().providerHealth, { persist: true, rerender: true });
-    updateOnlineMusicFeedback('Provider health was reset. NexPlay can try YouTube discovery again.', 'info');
+    updateOnlineMusicFeedback('Provider health was reset. Nagic can try YouTube discovery again.', 'info');
 }
 
 function isOnlineMusicYouTubeDiscoveryBlocked() {

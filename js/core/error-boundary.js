@@ -5,10 +5,10 @@ function report(error, source = 'runtime') {
     const normalized = error instanceof Error ? error : new Error(String(error || 'Unknown error'));
     if (reported.has(normalized)) return;
     reported.add(normalized);
-    console.error('[NexPlay]', source, normalized);
+    console.error('[Nagic]', source, normalized);
     try {
         if (typeof window.showToast === 'function') {
-            window.showToast(normalized.message || 'NexPlay encountered an error.', 'error');
+            window.showToast(normalized.message || 'Nagic encountered an error.', 'error');
         }
     } catch (_) {}
 }

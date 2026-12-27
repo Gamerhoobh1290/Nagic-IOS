@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>NexPlay Offline</title>
+    <title>Nagic Offline</title>
     <meta name="theme-color" content="#06b6d4">
     <meta http-equiv="Content-Security-Policy" content="default-src 'self' data: blob: file: about:; script-src 'self' 'unsafe-inline' blob: https://itunes.apple.com https://api.deezer.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: file: https://*.mzstatic.com https://*.dzcdn.net; media-src 'self' data: blob: file:; connect-src 'self' https://itunes.apple.com https://api.deezer.com https://lrclib.net https://api.lyrics.ovh https://*.mzstatic.com https://*.dzcdn.net; worker-src 'self' blob:; frame-src 'none'; font-src 'self' data:; object-src 'none'; base-uri 'self'; form-action 'self';">
     <link rel="manifest" href="./manifest.webmanifest">
@@ -677,7 +677,7 @@
 	            color: #cbd5e1;
 	            margin-top: 2px;
 	        }
-	        /* --- NEXPLAY VIDEO DNA (videoFsMode) --- */
+	        /* --- NAGIC VIDEO DNA (videoFsMode) --- */
 	        #videoFsModeOverlay {
 	            background:
 	                radial-gradient(circle at 18% 20%, rgba(6, 182, 212, 0.12), transparent 30%),
@@ -2179,7 +2179,7 @@
                         <i data-lucide="triangle" class="w-5 h-5 text-black fill-black rotate-90"></i>
                     </div>
                     <div>
-                        <h1 class="font-black text-xl tracking-tight text-white leading-none">NEXPLAY</h1>
+                        <h1 class="font-black text-xl tracking-tight text-white leading-none">NAGIC</h1>
                         <span class="text-[9px] font-mono text-gray-400 tracking-[0.3em] uppercase">Hyperion Build</span>
                     </div>
                 </div>
@@ -2394,7 +2394,7 @@
                             <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-2">
                                 <div>
                                     <h2 class="text-white font-bold text-sm md:text-base tracking-wide">Video URL Hub</h2>
-                                    <p class="text-xs text-gray-400">Paste YouTube, Vimeo, Dailymotion, or direct video links to watch inside NexPlay.</p>
+                                    <p class="text-xs text-gray-400">Paste YouTube, Vimeo, Dailymotion, or direct video links to watch inside Nagic.</p>
                                 </div>
                                 <span class="text-[10px] font-mono uppercase tracking-[0.16em] text-gray-500">Paste -> Load -> Watch</span>
                             </div>
@@ -2403,9 +2403,9 @@
                                 <button id="video-url-load-btn" class="px-4 py-3 rounded-xl bg-white text-black text-xs font-black uppercase tracking-wide hover:scale-[1.02] transition-transform">Load</button>
                                 <button id="video-url-save-btn" class="px-4 py-3 rounded-xl bg-white/10 border border-white/15 text-white text-xs font-bold uppercase tracking-wide hover:bg-white/20 transition-colors">Save</button>
                             </div>
-                            <p id="video-url-feedback" class="text-xs text-gray-400">Ready. Paste a URL and NexPlay will auto-detect the player.</p>
+                            <p id="video-url-feedback" class="text-xs text-gray-400">Ready. Paste a URL and Nagic will auto-detect the player.</p>
                             <div id="video-url-player" class="video-url-player-shell rounded-xl overflow-hidden border border-white/10">
-                                <div class="video-url-placeholder">Paste a video URL to start watching inside NexPlay.</div>
+                                <div class="video-url-placeholder">Paste a video URL to start watching inside Nagic.</div>
                             </div>
                             <div class="pt-1">
                                 <div class="flex items-center justify-between mb-2">
@@ -2445,7 +2445,7 @@
                         <p id="online-music-feedback" class="text-xs text-gray-400">Ready. Search streaming music, import YouTube Music playlists, add songs to your library, or use the desktop app for MP3 downloads.</p>
                                     <div class="rounded-xl border border-white/10 bg-black/25 p-3 space-y-2">
                                         <div class="text-[10px] font-black uppercase tracking-[0.16em] text-cyan-300/80">YouTube Music playlists</div>
-                                        <p class="text-[11px] text-gray-500">Paste a <span class="text-gray-300">music.youtube.com</span> or <span class="text-gray-300">youtube.com/playlist</span> link. NexPlay fetches tracks with your YouTube Data API key, adds them as streaming library items, and creates a playlist under Playlists.</p>
+                                        <p class="text-[11px] text-gray-500">Paste a <span class="text-gray-300">music.youtube.com</span> or <span class="text-gray-300">youtube.com/playlist</span> link. Nagic fetches tracks with your YouTube Data API key, adds them as streaming library items, and creates a playlist under Playlists.</p>
                                         <div class="flex flex-col sm:flex-row gap-2">
                                             <input id="online-music-playlist-url-input" type="text" placeholder="https://music.youtube.com/playlist?list=..." class="flex-1 bg-black/50 border border-white/10 rounded-lg px-3 py-2 text-xs text-white placeholder-gray-600 focus:outline-none focus:border-cyan-500">
                                             <button type="button" id="online-music-playlist-import-btn" class="shrink-0 px-4 py-2 rounded-lg border border-cyan-500/40 bg-cyan-500/10 text-[11px] font-black uppercase tracking-wide text-cyan-100 hover:bg-cyan-500/20 transition">Import playlist</button>
@@ -2453,14 +2453,14 @@
                                     </div>
                                     <div class="rounded-xl border border-white/10 bg-black/25 p-3 space-y-2">
                                         <div class="text-[10px] font-black uppercase tracking-[0.16em] text-emerald-300/80">Spotify to YouTube Music</div>
-                                        <p class="text-[11px] text-gray-500">To bring a Spotify playlist into NexPlay, first transfer it to YouTube Music with Soundiiz. Then come back here and paste the YouTube Music playlist link into the NexPlay importer above.</p>
+                                        <p class="text-[11px] text-gray-500">To bring a Spotify playlist into Nagic, first transfer it to YouTube Music with Soundiiz. Then come back here and paste the YouTube Music playlist link into the Nagic importer above.</p>
                                         <a href="https://soundiiz.com/tutorial/spotify-to-youtube-music" target="_blank" rel="noopener noreferrer" class="inline-flex items-center rounded-lg border border-emerald-400/30 bg-emerald-500/10 px-4 py-2 text-[11px] font-black uppercase tracking-wide text-emerald-200 transition hover:bg-white/10">Open Soundiiz</a>
                                     </div>
                                 </div>
                                 <div class="rounded-2xl border border-white/10 bg-black/30 p-4">
                                     <div class="text-[10px] uppercase tracking-[0.18em] text-cyan-300/80 font-black">Shared Player</div>
-                                    <h3 class="mt-2 text-lg font-black text-white">Online songs use the same NexPlay transport as local files.</h3>
-                                    <p id="online-music-current-status" class="mt-2 text-sm text-gray-400">Play a result here, then use the normal NexPlay controls below. The YouTube iframe stays hidden and local playback is stopped automatically.</p>
+                                    <h3 class="mt-2 text-lg font-black text-white">Online songs use the same Nagic transport as local files.</h3>
+                                    <p id="online-music-current-status" class="mt-2 text-sm text-gray-400">Play a result here, then use the normal Nagic controls below. The YouTube iframe stays hidden and local playback is stopped automatically.</p>
                                     <div class="mt-4 flex items-center gap-3 rounded-2xl border border-white/10 bg-black/40 px-3 py-3">
                                         <div class="relative h-14 w-14 shrink-0 overflow-hidden rounded-xl border border-white/10 bg-black/60">
                                             <img id="online-music-current-cover" src="" alt="Current online track cover" class="hidden h-full w-full object-cover">
@@ -2513,7 +2513,7 @@
                                     <div class="max-w-3xl text-left">
                                         <div class="inline-flex items-center gap-2 rounded-full border border-cyan-400/20 bg-cyan-400/10 px-4 py-2 text-[11px] font-black uppercase tracking-[0.18em] text-cyan-200">
                                             <i data-lucide="sparkles" class="h-4 w-4"></i>
-                                            Welcome To NexPlay
+                                            Welcome To Nagic
                                         </div>
                                         <h2 class="mt-4 text-4xl md:text-5xl font-black tracking-tight text-white">Bring your songs in, then start playing right away.</h2>
                                         <p class="mt-4 max-w-2xl text-sm md:text-base leading-7 text-gray-300">Import music from your device, click any track to play it, and use favorites, playlists, right-click actions, and simple settings as you go. This screen is here to help first-time users get moving fast.</p>
@@ -2530,7 +2530,7 @@
                                             <i data-lucide="upload" class="h-5 w-5"></i>
                                         </div>
                                         <h3 class="text-lg font-black text-white">1. Import your music</h3>
-                                        <p class="mt-2 text-sm leading-6 text-gray-300">Click <span class="font-semibold text-white">Import Songs</span> or drag files into the window. NexPlay accepts common audio formats like MP3, M4A, FLAC, WAV, AAC, OGG, and Opus. For the cleanest titles and artists, it is best to name files like <span class="font-semibold text-white">Artist - Song</span>.</p>
+                                        <p class="mt-2 text-sm leading-6 text-gray-300">Click <span class="font-semibold text-white">Import Songs</span> or drag files into the window. Nagic accepts common audio formats like MP3, M4A, FLAC, WAV, AAC, OGG, and Opus. For the cleanest titles and artists, it is best to name files like <span class="font-semibold text-white">Artist - Song</span>.</p>
                                         <p class="mt-3 text-xs font-mono uppercase tracking-[0.14em] text-gray-500">Best results: use Artist - Song. Tip: start with 3 to 5 songs for your first test.</p>
                                     </article>
                                     <article class="rounded-[1.5rem] border border-white/10 bg-black/30 p-5 text-left">
@@ -2557,7 +2557,7 @@
                                     </div>
                                     <div class="rounded-[1.5rem] border border-white/10 bg-white/[0.04] p-5 text-left">
                                         <div class="text-[11px] font-black uppercase tracking-[0.18em] text-cyan-200">Works Beyond Songs Too</div>
-                                        <p class="mt-3 text-sm leading-7 text-gray-300">If you want more than local songs, NexPlay also supports local video files and an Online Videos hub for saved video links.</p>
+                                        <p class="mt-3 text-sm leading-7 text-gray-300">If you want more than local songs, Nagic also supports local video files and an Online Videos hub for saved video links.</p>
                                     </div>
                                 </div>
                             </div>
@@ -2606,7 +2606,7 @@
             <!-- Info -->
 	            <div class="hidden sm:block min-w-[120px] max-w-[200px] cursor-pointer" onclick="openNowPlaying()">
                 <div id="mini-title" class="text-sm font-bold text-white truncate">Standby</div>
-                <div id="mini-artist" class="text-xs text-gray-400 truncate font-mono">NexPlay OS</div>
+                <div id="mini-artist" class="text-xs text-gray-400 truncate font-mono">Nagic OS</div>
             </div>
 
             <!-- Controls -->
@@ -3007,7 +3007,7 @@
                     </div>
                     <div class="flex-1 min-w-0">
                         <div id="command-palette-title" class="text-sm font-black uppercase tracking-[0.22em] text-white">Command Palette</div>
-                        <div id="command-palette-subtitle" class="text-xs text-gray-400">Jump through NexPlay actions, views, and tracks.</div>
+                        <div id="command-palette-subtitle" class="text-xs text-gray-400">Jump through Nagic actions, views, and tracks.</div>
                     </div>
                     <button onclick="closeCommandPalette()" class="p-2 rounded-full text-gray-500 hover:text-white hover:bg-white/10 transition" aria-label="Close command palette">
                         <i data-lucide="x" class="w-5 h-5"></i>
@@ -3251,14 +3251,14 @@
                 id: 'piano-tiles',
                 title: 'NexBeat Tiles',
                 icon: 'keyboard',
-                description: 'Tap falling beat tiles with fully customizable lane controls while NexPlay maps songs into fair rhythm patterns.',
+                description: 'Tap falling beat tiles with fully customizable lane controls while Nagic maps songs into fair rhythm patterns.',
                 accent: 'from-cyan-500/18 via-emerald-300/10 to-transparent'
             },
             {
                 id: 'math-unlock',
                 title: 'Math Unlock Game',
                 icon: 'calculator',
-                description: 'Pick any song from your library, solve the equation, and unlock normal NexPlay playback.',
+                description: 'Pick any song from your library, solve the equation, and unlock normal Nagic playback.',
                 accent: 'from-cyan-500/18 via-cyan-400/8 to-transparent'
             },
             {
@@ -3293,7 +3293,7 @@
                 id: 'finish-the-lyrics',
                 title: 'Finish the Lyrics',
                 icon: 'quote',
-                description: 'Complete missing words from lyrics already stored in your NexPlay library.',
+                description: 'Complete missing words from lyrics already stored in your Nagic library.',
                 accent: 'from-rose-500/18 via-pink-300/10 to-transparent'
             },
             {
@@ -3944,7 +3944,7 @@
 	            const lastError = runtimeDiagnostics.lastError?.message || 'none';
 	            const lastRecovery = runtimeDiagnostics.lastRecovery?.message || 'none';
 	            return [
-	                'NexPlay Debug',
+	                'Nagic Debug',
 	                `source: ${source}`,
 	                `track: ${sanitizeText(track?.id || '') || 'none'}`,
 	                `index: ${Number.isFinite(queueIndex) ? queueIndex : -1}`,
@@ -4374,7 +4374,7 @@
             processingQueue: false,
             // Auto queue: when true, clicking a track builds a queue from the current view
             autoQueueEnabled: true,
-	            // NexPlay display modes (app-controlled overlays)
+	            // Nagic display modes (app-controlled overlays)
             // Crossfade settings
             crossfadeEnabled: false,
             crossfadeDuration: 0,
@@ -4679,8 +4679,8 @@ isQueueOverlayOpen: false
                 const isDesktopRuntime = isDesktopRuntimeAvailable();
                 if (description) {
                     description.textContent = isDesktopRuntime
-                ? 'Search streaming music, play results instantly, import YouTube Music playlists, add tracks to NexPlay, or download MP3 copies in the desktop app.'
-                : 'Search streaming music, play results instantly, import YouTube Music playlists, and add tracks to NexPlay. MP3 downloads stay in the desktop app.';
+                ? 'Search streaming music, play results instantly, import YouTube Music playlists, add tracks to Nagic, or download MP3 copies in the desktop app.'
+                : 'Search streaming music, play results instantly, import YouTube Music playlists, and add tracks to Nagic. MP3 downloads stay in the desktop app.';
                 }
                 if (badges) {
                     badges.innerHTML = `${renderOnlineMusicRuntimeBadge()}${renderOnlineMusicRuntimeBadge('downloads')}`;
@@ -5997,10 +5997,10 @@ isQueueOverlayOpen: false
             return sanitizeText(track?.id || track?.fingerprint || `${track?.artist || ''}|${track?.title || ''}|${track?.type || ''}`.toLowerCase());
         }
         function buildTrackCoverPlaceholderDataUri(track = null) {
-            const title = sanitizeText(track?.title || 'NexPlay').slice(0, 28).toUpperCase();
+            const title = sanitizeText(track?.title || 'Nagic').slice(0, 28).toUpperCase();
             const artist = sanitizeText(track?.artist || (track?.type === 'video' ? 'Video Track' : 'Audio Track')).slice(0, 28).toUpperCase();
             const kind = track?.type === 'video' ? 'VIDEO' : 'AUDIO';
-            const safeTitle = escapeSvgText(title || 'NEXPLAY');
+            const safeTitle = escapeSvgText(title || 'NAGIC');
             const safeArtist = escapeSvgText(artist || 'TRACK');
             const safeKind = escapeSvgText(kind);
             const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#0f172a"/><stop offset="100%" stop-color="#164e63"/></linearGradient></defs><rect width="600" height="600" fill="url(#g)"/><circle cx="300" cy="250" r="150" fill="rgba(255,255,255,0.08)"/><circle cx="300" cy="250" r="70" fill="rgba(255,255,255,0.16)"/><circle cx="300" cy="250" r="24" fill="rgba(255,255,255,0.48)"/><text x="300" y="465" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="42" font-weight="800" fill="#e2e8f0">${safeTitle}</text><text x="300" y="510" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="600" fill="rgba(226,232,240,0.82)">${safeArtist}</text><text x="300" y="78" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="700" fill="rgba(226,232,240,0.72)" letter-spacing="8">${safeKind}</text></svg>`;
@@ -8991,7 +8991,7 @@ isQueueOverlayOpen: false
                                             <i data-lucide="shield" class="h-4 w-4"></i>
                                             Private Mode
                                         </div>
-                                        <h2 class="mt-4 text-3xl font-black tracking-normal text-white md:text-5xl">NexPlay Vault</h2>
+                                        <h2 class="mt-4 text-3xl font-black tracking-normal text-white md:text-5xl">Nagic Vault</h2>
                                         <div class="mt-3 flex flex-wrap gap-2 text-[10px] font-black uppercase tracking-[0.16em] text-stone-300">
                                             <span class="border-l border-rose-200/25 pl-3">${temporaryCount} temp track${temporaryCount === 1 ? '' : 's'}</span>
                                             <span class="border-l border-rose-200/25 pl-3">${searchCount} search result${searchCount === 1 ? '' : 's'}</span>
@@ -9884,7 +9884,7 @@ isQueueOverlayOpen: false
                                         <div id="notypad-live-counts" class="space-y-2">${renderNotyPadMetricRows(getNotyPadMetrics(note.text))}</div>
                                     </div>
                                     <div class="rounded-2xl border border-dashed border-white/10 bg-black/15 px-4 py-4 text-xs leading-6 text-gray-400">
-                                        Use this for scratch notes, lyrics planning, playlist ideas, reminders, or quick text you want NexPlay to keep between launches.
+                                        Use this for scratch notes, lyrics planning, playlist ideas, reminders, or quick text you want Nagic to keep between launches.
                                     </div>
                                 </aside>
                             </div>
@@ -10778,7 +10778,7 @@ isQueueOverlayOpen: false
             if (!source) {
                 const placeholder = document.createElement('div');
                 placeholder.className = 'video-url-placeholder';
-                placeholder.textContent = 'Paste a video URL to start watching inside NexPlay.';
+                placeholder.textContent = 'Paste a video URL to start watching inside Nagic.';
                 host.appendChild(placeholder);
                 return;
             }
@@ -11112,7 +11112,7 @@ isQueueOverlayOpen: false
             const input = document.getElementById('video-url-input');
             if (input) input.value = source.canonicalUrl || source.rawUrl || '';
             if (source.sourceType === 'youtube' && !getSafeAppOrigin()) {
-                updateVideoUrlFeedback('YouTube embeds can fail in local/app mode (Error 153). Open NexPlay on http://localhost:5000/ for inline playback.', 'warn');
+                updateVideoUrlFeedback('YouTube embeds can fail in local/app mode (Error 153). Open Nagic on http://localhost:5000/ for inline playback.', 'warn');
             } else {
                 updateVideoUrlFeedback(`Loaded ${source.platformLabel || 'video'} player.`, 'success');
             }
@@ -11195,7 +11195,7 @@ isQueueOverlayOpen: false
             persistVideoUrlLibrary();
             persistExtendedStores();
             renderVideoUrlLibrary();
-            updateVideoUrlFeedback('Video link saved to your NexPlay library.', 'success');
+            updateVideoUrlFeedback('Video link saved to your Nagic library.', 'success');
             if (!opts.quiet) showToast('Video link saved.', 'info');
             return entry;
         }
@@ -12070,7 +12070,7 @@ isQueueOverlayOpen: false
 
         function resetOnlineMusicProviderHealth() {
             updateOnlineMusicProviderHealth(createDefaultOnlineMusicState().providerHealth, { persist: true, rerender: true });
-            updateOnlineMusicFeedback('Provider health was reset. NexPlay can try YouTube discovery again.', 'info');
+            updateOnlineMusicFeedback('Provider health was reset. Nagic can try YouTube discovery again.', 'info');
         }
 
         function isOnlineMusicYouTubeDiscoveryBlocked() {
@@ -14111,7 +14111,7 @@ isQueueOverlayOpen: false
 
         /**
          * Import a YouTube / YouTube Music playlist: loads tracks via the Data API, saves each as an
-         * online library entry, and creates a NexPlay playlist containing those tracks.
+         * online library entry, and creates a Nagic playlist containing those tracks.
          */
         async function importYouTubeMusicPlaylistFromInput(rawInput = '', options = {}) {
             if (onlineMusicPlaylistImportBusy) return null;
@@ -14295,7 +14295,7 @@ isQueueOverlayOpen: false
             if (state.activeTab === 'online-music') renderOnlineMusicContent();
             else renderTracks({ preserveScroll: true });
             if (!options.quiet) {
-                updateOnlineMusicFeedback(`Added "${saved.title}" to your NexPlay library.`, 'success');
+                updateOnlineMusicFeedback(`Added "${saved.title}" to your Nagic library.`, 'success');
                 showToast('Added to library.', 'info');
             }
             return saved;
@@ -14388,10 +14388,10 @@ isQueueOverlayOpen: false
                 artist.classList.toggle('text-gray-500', !canOpenArtist);
             }
             if (status) {
-                if (!current) status.textContent = 'Play a result here, then use the shared NexPlay transport below.';
+                if (!current) status.textContent = 'Play a result here, then use the shared Nagic transport below.';
                 else if (online.pendingTrackId && online.pendingTrackId === current.id) status.textContent = 'Downloading MP3 copy in the desktop queue.';
                 else if (isConnecting) status.textContent = 'Connecting the hidden YouTube player...';
-                else if (online.isPlaying) status.textContent = isSaved ? 'Streaming through the shared NexPlay player.' : 'Streaming search result through the shared NexPlay player.';
+                else if (online.isPlaying) status.textContent = isSaved ? 'Streaming through the shared Nagic player.' : 'Streaming search result through the shared Nagic player.';
                 else status.textContent = isSaved ? 'Saved streaming track ready in the shared player.' : 'Search result ready in the shared player.';
             }
             if (cover && fallback) {
@@ -16934,7 +16934,7 @@ isQueueOverlayOpen: false
                                         : ''}
                                     <p class="mt-3 max-w-3xl text-sm leading-6 text-gray-400">${escapeHtml(release.description || 'Play any track here, or jump back to the artist page to browse more releases.')}</p>
                                     ${missingTrackCount > 0
-                                        ? `<p class="mt-2 text-xs text-amber-200">Some songs are still unavailable. NexPlay recovered as many embeddable matches as it could.</p>`
+                                        ? `<p class="mt-2 text-xs text-amber-200">Some songs are still unavailable. Nagic recovered as many embeddable matches as it could.</p>`
                                         : ''}
                                 </div>
                             </div>
@@ -17168,7 +17168,7 @@ isQueueOverlayOpen: false
                 container.classList.remove('multi-select-active');
             }
             if (!getSafeAppOrigin()) {
-                updateOnlineMusicFeedback('YouTube embeds work best when NexPlay is served over http://localhost:5000/ instead of file://.', 'warn');
+                updateOnlineMusicFeedback('YouTube embeds work best when Nagic is served over http://localhost:5000/ instead of file://.', 'warn');
             } else {
                 updateOnlineMusicFeedback(getOnlineMusicState().searchStatus, 'info');
             }
@@ -18340,7 +18340,7 @@ isQueueOverlayOpen: false
                     appendOnlineMusicImportReviewItem({
                         kind: 'metadata',
                         title: `${trackData.title || fileName} needs review`,
-                        detail: `Imported without ${missingBits}. NexPlay will try to enrich it later.`,
+                        detail: `Imported without ${missingBits}. Nagic will try to enrich it later.`,
                         trackId: trackData.id
                     });
                 }
@@ -18461,7 +18461,7 @@ isQueueOverlayOpen: false
                     appendOnlineMusicImportReviewItem({
                         kind: 'metadata',
                         title: `${trackData.title || file.name} needs review`,
-                        detail: `Imported without ${missingBits}. NexPlay will try to enrich it later.`,
+                        detail: `Imported without ${missingBits}. Nagic will try to enrich it later.`,
                         trackId: trackData.id
                     });
                 }
@@ -21975,24 +21975,24 @@ isQueueOverlayOpen: false
         }
 
         const SETTINGS_HELP_TEXT = Object.freeze({
-            themeMode: 'Choose how NexPlay looks overall. Dark is easier in dim rooms, Light is brighter in daylight, and System follows your device setting automatically.',
+            themeMode: 'Choose how Nagic looks overall. Dark is easier in dim rooms, Light is brighter in daylight, and System follows your device setting automatically.',
             density: 'Changes how roomy or compact the layout feels. Cozy leaves more breathing room, while Compact fits more controls and tracks on screen.',
             defaultViewMode: 'Choose how your library usually appears when a track list opens. List is easier to scan quickly, while Grid gives artwork more space.',
-            defaultStartTab: 'Pick the section NexPlay opens to when the app starts so you land where you normally begin.',
+            defaultStartTab: 'Pick the section Nagic opens to when the app starts so you land where you normally begin.',
             sidebarWidth: 'Makes the left navigation panel narrower or wider. A wider sidebar is easier to read; a narrower one gives more room to your library.',
             visualizerIntensity: 'Controls how strong the visual motion and audio-reactive effects feel. Higher values look more energetic, lower values feel calmer.',
             reducedMotion: 'Turns down most animations and hover movement. This can make the interface feel steadier and more comfortable if motion is distracting.',
             autoplayOnTrackClick: 'When this is on, selecting a track starts playback right away. When it is off, the track loads first and waits for you to press play.',
-            seekStepSeconds: 'Sets how far NexPlay jumps when you use skip or seek controls. Larger values move faster through a track, smaller values feel more precise.',
+            seekStepSeconds: 'Sets how far Nagic jumps when you use skip or seek controls. Larger values move faster through a track, smaller values feel more precise.',
             speedAudio: 'Sets the normal playback speed for songs, podcasts, and other audio files. A value of 1.00x means the sound plays at its natural speed.',
             speedVideo: 'Sets the normal playback speed for videos. This is useful if you usually watch a little faster or slower than normal.',
             skipIntroSeconds: 'Automatically moves past the first part of playback by this amount. Helpful for long intros, spoken lead-ins, or empty silence at the start.',
             skipOutroSeconds: 'Leaves the last part of playback early by this amount. Helpful for long fade-outs, credits, or silence at the end of a file.',
-            pauseWhenHidden: 'Pauses playback when NexPlay is no longer the active tab or window. This helps prevent audio or video from continuing in the background by accident.',
+            pauseWhenHidden: 'Pauses playback when Nagic is no longer the active tab or window. This helps prevent audio or video from continuing in the background by accident.',
             localResume: 'Remembers where you stopped in imported files so you can continue later instead of finding your place again.',
             onlineResume: 'Remembers where you stopped in pasted direct links and embedded online videos. YouTube music search results always restart when you switch tracks.',
             minimumDurationSeconds: 'Only saves a resume point for media longer than this amount. Short clips usually do not need a saved place.',
-            historyLimit: 'Controls how many recently played items NexPlay keeps in your history list before older ones drop off.',
+            historyLimit: 'Controls how many recently played items Nagic keeps in your history list before older ones drop off.',
             privateSessionLaunch: 'Opens the dedicated private-session workspace. Items imported or searched there stay temporary and are cleared when you leave the page.',
             rememberPerVideoAdjustments: 'Saves video tuning like brightness, contrast, and sharpness for each individual video so each one can keep its own look.',
             fullscreenBehavior: 'Choose what happens when you open a video. Manual stays in the standard view, Immersive opens the larger cinematic view, and Immersive + Fullscreen also asks the browser for fullscreen.',
@@ -22003,7 +22003,7 @@ isQueueOverlayOpen: false
             favoriteWeight: 'Tells Smart Auto-Queue how strongly it should favor tracks you marked as favorites. Higher values bring favorites forward more often.',
             recencyWeight: 'Tells Smart Auto-Queue how much recent activity should matter. Higher values make newer or more recently touched tracks show up more often.',
             sameArtistPenalty: 'Reduces back-to-back picks from the same artist. Higher values create more variety between artists.',
-            tagAffinityWeight: 'Gives more weight to matching tags and similar moods when NexPlay builds an automatic queue.',
+            tagAffinityWeight: 'Gives more weight to matching tags and similar moods when Nagic builds an automatic queue.',
             longFormBias: 'Moves automatic queues toward shorter or longer content. Negative values lean shorter, while positive values lean longer.',
             storyModeAggression: 'Controls how strongly Story Mode shapes a queue from warmup to peak to cooldown. Higher values make the progression feel more dramatic.'
         });
@@ -22013,7 +22013,7 @@ isQueueOverlayOpen: false
                 default: {
                     id: 'default',
                     label: 'Default',
-                    helpText: 'Resets playback, appearance, resume, queue, and video behavior to NexPlay\u2019s original balanced defaults.',
+                    helpText: 'Resets playback, appearance, resume, queue, and video behavior to Nagic\u2019s original balanced defaults.',
                     scenePackId: DEFAULT_SCENE_PACK,
                     enableScenePacks: false,
                     settingsPatch: {
@@ -22808,7 +22808,7 @@ isQueueOverlayOpen: false
                                     </div>
                                 </div>
                             ` : `
-                                <div class="rounded-xl border border-dashed border-white/10 px-3 py-4 text-xs text-gray-500">Watch folders stay read-only on the web build. NexPlay remembers ${watchedFolders.length} saved folder${watchedFolders.length === 1 ? '' : 's'} from desktop sessions, but only the Electron app can scan or sync them.</div>
+                                <div class="rounded-xl border border-dashed border-white/10 px-3 py-4 text-xs text-gray-500">Watch folders stay read-only on the web build. Nagic remembers ${watchedFolders.length} saved folder${watchedFolders.length === 1 ? '' : 's'} from desktop sessions, but only the Electron app can scan or sync them.</div>
                             `}
                         </div>
                     </div>
@@ -23021,7 +23021,7 @@ isQueueOverlayOpen: false
                 case 'history':
                     return {
                         title: 'No history yet',
-                        subtitle: 'Play a track once and NexPlay will remember it here.',
+                        subtitle: 'Play a track once and Nagic will remember it here.',
                         primaryActionLabel: 'Open Library',
                         primaryAction: goLibrary
                     };
@@ -23044,7 +23044,7 @@ isQueueOverlayOpen: false
                 case 'videos':
                     return {
                         title: 'No videos in this view',
-                        subtitle: 'Import local video files like MP4, WebM, MOV, or MKV if you want them in NexPlay too.',
+                        subtitle: 'Import local video files like MP4, WebM, MOV, or MKV if you want them in Nagic too.',
                         primaryActionLabel: 'Import Media',
                         primaryAction: importSongs,
                         secondaryActionLabel: 'Open Library',
@@ -23333,7 +23333,7 @@ isQueueOverlayOpen: false
 	            if (fsModeArtist) fsModeArtist.textContent = safeTrack?.artist || 'Playback idle';
 	            const cover = safeTrack
 	                ? getTrackCoverOrFallback(safeTrack)
-	                : buildTrackCoverPlaceholderDataUri({ title: 'NexPlay', artist: 'Ready', type: 'audio' });
+	                : buildTrackCoverPlaceholderDataUri({ title: 'Nagic', artist: 'Ready', type: 'audio' });
 	            const miniCover = document.getElementById('mini-cover');
 	            const windowedCover = document.getElementById('windowedModeCoverArt');
 	            const windowedBg = document.getElementById('windowedModeBgArt');
@@ -24816,7 +24816,7 @@ isQueueOverlayOpen: false
                         <ul class="mt-4 space-y-3 text-sm leading-7 text-gray-300">
                             <li>Each step plays a 10-second snippet with no tile highlight.</li>
                             <li>Wrong picks add strikes and reset current input for the same round.</li>
-                            <li>If a snippet source fails, NexPlay automatically swaps to a fresh pattern.</li>
+                            <li>If a snippet source fails, Nagic automatically swaps to a fresh pattern.</li>
                             <li>Three strikes restarts the round with the same difficulty.</li>
                         </ul>
                         <div class="mt-6 rounded-[1.5rem] border border-white/10 bg-black/30 px-4 py-4">
@@ -24847,11 +24847,11 @@ isQueueOverlayOpen: false
             const fsTitle = getCachedElement('fsModeTrackTitle');
             const fsArtist = getCachedElement('fsModeTrackArtist');
             if (miniTitle) miniTitle.textContent = 'Standby';
-            if (miniArtist) miniArtist.textContent = 'NexPlay OS';
+            if (miniArtist) miniArtist.textContent = 'Nagic OS';
             if (windowedTitle) windowedTitle.textContent = 'Standby';
-            if (windowedArtist) windowedArtist.textContent = 'NexPlay OS';
+            if (windowedArtist) windowedArtist.textContent = 'Nagic OS';
             if (fsTitle) fsTitle.textContent = 'Standby';
-            if (fsArtist) fsArtist.textContent = 'NexPlay OS';
+            if (fsArtist) fsArtist.textContent = 'Nagic OS';
             if (miniCover) {
                 miniCover.src = '';
                 miniCover.classList.add('hidden');
@@ -26075,7 +26075,7 @@ isQueueOverlayOpen: false
                     duration,
                     source: 'analysis-assisted-grid',
                     bpmEstimate,
-                    analysisSummary: 'Waveform peaks were sparse, so NexPlay filled a steady rhythm grid.'
+                    analysisSummary: 'Waveform peaks were sparse, so Nagic filled a steady rhythm grid.'
                 });
             }
             return sanitizePianoTilesBeatmapEntry({
@@ -26173,7 +26173,7 @@ isQueueOverlayOpen: false
                 trackKey: getPianoTilesTrackCacheKey(track),
                 trackId: track.id
             });
-            if (!beatmap) throw new Error('NexPlay could not build a playable beatmap for this song.');
+            if (!beatmap) throw new Error('Nagic could not build a playable beatmap for this song.');
             persistPianoTilesBeatmap(track, beatmap);
             setPianoTilesAnalysisStatus('Beatmap cached. Launching run...', 100);
             await waitForMusicGame(160);
@@ -26841,8 +26841,8 @@ isQueueOverlayOpen: false
                                 <i data-lucide="gamepad-2" class="h-4 w-4"></i>
                                 Music Games
                             </div>
-                            <h2 class="mt-4 text-3xl md:text-5xl font-black tracking-tight text-white">Turn your music library into a playable NexPlay arcade.</h2>
-                            <p class="mt-4 max-w-2xl text-sm md:text-base leading-7 text-gray-300">Every game in this hub is driven by songs already inside NexPlay, including imported tracks and saved online music. Pick a mode, stay inside the app, and jump back to the hub whenever you want.</p>
+                            <h2 class="mt-4 text-3xl md:text-5xl font-black tracking-tight text-white">Turn your music library into a playable Nagic arcade.</h2>
+                            <p class="mt-4 max-w-2xl text-sm md:text-base leading-7 text-gray-300">Every game in this hub is driven by songs already inside Nagic, including imported tracks and saved online music. Pick a mode, stay inside the app, and jump back to the hub whenever you want.</p>
                         </div>
                         <div class="grid gap-3 sm:grid-cols-2 xl:grid-cols-4">
                             <div class="rounded-[1.4rem] border border-white/10 bg-black/25 px-4 py-4">
@@ -26874,7 +26874,7 @@ isQueueOverlayOpen: false
                             <div>
                                 <div class="text-[11px] font-black uppercase tracking-[0.18em] text-cyan-200">Library Required</div>
                                 <h3 class="mt-3 text-2xl font-black text-white">Add a few songs to your library to wake up Music Games.</h3>
-                                <p class="mt-2 max-w-2xl text-sm leading-7 text-gray-400">The hub stays visible, but each game needs songs from your NexPlay library before it can run. Imported tracks, saved online music, cover art, artists, lyrics, and play counts unlock richer rounds automatically.</p>
+                                <p class="mt-2 max-w-2xl text-sm leading-7 text-gray-400">The hub stays visible, but each game needs songs from your Nagic library before it can run. Imported tracks, saved online music, cover art, artists, lyrics, and play counts unlock richer rounds automatically.</p>
                             </div>
                             <div class="flex flex-wrap gap-3">
                                 <button onclick="requestMediaImport()" class="rounded-2xl bg-white px-5 py-3 text-sm font-black uppercase tracking-[0.14em] text-black transition hover:scale-[1.02]">Import Songs</button>
@@ -26970,7 +26970,7 @@ isQueueOverlayOpen: false
                 renderMusicGames();
                 return false;
             }
-            math.feedback = `"${track.title}" unlocked. NexPlay is handing playback back to the main player.`;
+            math.feedback = `"${track.title}" unlocked. Nagic is handing playback back to the main player.`;
             math.unlockedTrackId = track.id;
             clearMusicGamePlaybackSnapshot();
             stopMusicGamePreview({ restore: false, resetShell: false });
@@ -27407,7 +27407,7 @@ isQueueOverlayOpen: false
         function renderPianoTilesStartScreen() {
             const tracks = getPianoTilesCandidateTracks();
             if (!tracks.length) {
-                return renderMusicGameShell('piano-tiles', renderMusicGameUnavailable('NexBeat Tiles Needs Songs', 'Add local songs or saved online music to your NexPlay library first.', 'Back To Hub'));
+                return renderMusicGameShell('piano-tiles', renderMusicGameUnavailable('NexBeat Tiles Needs Songs', 'Add local songs or saved online music to your Nagic library first.', 'Back To Hub'));
             }
             loadPianoTilesKeyBindings();
             const piano = getMusicGamesState().pianoTiles;
@@ -27695,7 +27695,7 @@ isQueueOverlayOpen: false
                             <div>
                                 <div class="text-[10px] font-black uppercase tracking-[0.18em] text-gray-500">Track Picker</div>
                                 <h3 class="mt-2 text-xl font-black text-white">Choose the song you want to unlock.</h3>
-                                <p class="mt-2 max-w-2xl text-sm leading-7 text-gray-400">Selecting a track opens a math-only unlock popup inside NexPlay. Solve it and the main player takes over normally.</p>
+                                <p class="mt-2 max-w-2xl text-sm leading-7 text-gray-400">Selecting a track opens a math-only unlock popup inside Nagic. Solve it and the main player takes over normally.</p>
                             </div>
                             <div class="text-xs font-mono text-gray-500">${tracks.length} library tracks</div>
                         </div>
@@ -27728,7 +27728,7 @@ isQueueOverlayOpen: false
                                         <div class="rounded-[1.3rem] border border-white/10 bg-black/35 px-4 py-4">
                                             <div class="text-[10px] font-black uppercase tracking-[0.18em] text-gray-500">Math Only</div>
                                             <div class="mt-3 text-3xl font-black tracking-tight text-white">${escapeHtml(challenge.prompt)}</div>
-                                            <p class="mt-2 text-sm leading-7 text-gray-400">No timer. Solve the equation and NexPlay unlocks normal playback immediately.</p>
+                                            <p class="mt-2 text-sm leading-7 text-gray-400">No timer. Solve the equation and Nagic unlocks normal playback immediately.</p>
                                         </div>
                                         <label class="block">
                                             <span class="text-xs font-black uppercase tracking-[0.16em] text-gray-400">Your answer</span>
@@ -27763,7 +27763,7 @@ isQueueOverlayOpen: false
         function renderSongRaceGame() {
             const tracks = getMusicGameLocalAudioTracks();
             if (tracks.length < 3) {
-                return renderMusicGameShell('song-race', renderMusicGameUnavailable('Song Race Needs More Songs', 'Add at least three library tracks so NexPlay can draft a competitive race grid.', 'Back To Hub'));
+                return renderMusicGameShell('song-race', renderMusicGameUnavailable('Song Race Needs More Songs', 'Add at least three library tracks so Nagic can draft a competitive race grid.', 'Back To Hub'));
             }
             const race = getMusicGamesState().songRace;
             if (!race.running && !race.lanes.length) {
@@ -27790,7 +27790,7 @@ isQueueOverlayOpen: false
         function renderMemoryPlaylistGame() {
             const tracks = getMusicGameLocalAudioTracks();
             if (tracks.length < 4) {
-                return renderMusicGameShell('memory-playlist', renderMusicGameUnavailable('Memory Playlist Needs More Songs', 'Add at least four library tracks so NexPlay can generate replay patterns with decoys.', 'Back To Hub'));
+                return renderMusicGameShell('memory-playlist', renderMusicGameUnavailable('Memory Playlist Needs More Songs', 'Add at least four library tracks so Nagic can generate replay patterns with decoys.', 'Back To Hub'));
             }
             const memory = getMusicGamesState().memoryPlaylist;
             return renderMusicGameShell('memory-playlist', `<div id="music-games-memory-runtime">${renderMusicGameMemoryPlaylistRuntime(memory, tracks)}</div>`);
@@ -28262,7 +28262,7 @@ isQueueOverlayOpen: false
             quiz.answered = true;
             const wasCorrect = quiz.selectedArtist === quiz.correctArtist;
             quiz.feedback = wasCorrect
-                ? 'Correct. NexPlay matched the artist.'
+                ? 'Correct. Nagic matched the artist.'
                 : `Not this round. The correct artist was ${quiz.correctArtist || 'Unknown artist'}.`;
             renderMusicGames();
             await restoreMusicGamePlayback();
@@ -28408,7 +28408,7 @@ isQueueOverlayOpen: false
                 lyrics.selectedWord = '';
                 lyrics.answered = false;
                 lyrics.feedback = '';
-                lyrics.unavailableReason = 'This game now needs synced (timed) lyrics. Add LRC-style lyrics so NexPlay can replay the exact line after a correct answer.';
+                lyrics.unavailableReason = 'This game now needs synced (timed) lyrics. Add LRC-style lyrics so Nagic can replay the exact line after a correct answer.';
                 renderMusicGames();
                 return false;
             }
@@ -29386,7 +29386,7 @@ isQueueOverlayOpen: false
             navigator.mediaSession.metadata = new MediaMetadata({
                 title: track.title || 'Unknown',
                 artist: track.artist || 'Unknown',
-                album: 'NexPlay',
+                album: 'Nagic',
                 artwork: art
             });
             updateMediaPositionState(true);
@@ -31338,7 +31338,7 @@ isQueueOverlayOpen: false
             const now = new Date();
             const stamp = `${now.getFullYear()}${String(now.getMonth() + 1).padStart(2, '0')}${String(now.getDate()).padStart(2, '0')}_${String(now.getHours()).padStart(2, '0')}${String(now.getMinutes()).padStart(2, '0')}`;
             link.href = URL.createObjectURL(blob);
-            link.download = `nexplay_backup_${stamp}.json`;
+            link.download = `nagic_backup_${stamp}.json`;
             document.body.appendChild(link);
             link.click();
             document.body.removeChild(link);
@@ -32245,7 +32245,7 @@ isQueueOverlayOpen: false
         function getCommandPaletteContextConfig(context = state.commandPaletteContext) {
             const defaults = {
                 title: 'Command Palette',
-                subtitle: 'Jump through NexPlay actions, views, and tracks.',
+                subtitle: 'Jump through Nagic actions, views, and tracks.',
                 placeholder: 'Search commands, tabs, or tracks...'
             };
             if (!context || !context.kind) return defaults;
@@ -32257,7 +32257,7 @@ isQueueOverlayOpen: false
                 return {
                     title: 'Track Actions',
                     subtitle,
-                    placeholder: 'Search track actions or NexPlay commands...'
+                    placeholder: 'Search track actions or Nagic commands...'
                 };
             }
             if (context.kind === 'selection') {
@@ -32265,7 +32265,7 @@ isQueueOverlayOpen: false
                 return {
                     title: 'Selection Actions',
                     subtitle: `${count} track${count === 1 ? '' : 's'} selected`,
-                    placeholder: 'Search selection actions or NexPlay commands...'
+                    placeholder: 'Search selection actions or Nagic commands...'
                 };
             }
             if (context.kind === 'library') {
@@ -32273,7 +32273,7 @@ isQueueOverlayOpen: false
                 return {
                     title: 'Library Actions',
                     subtitle: activeTab ? `${activeTab.l} shortcuts for the current view` : 'Right-click shortcuts for the current view',
-                    placeholder: 'Search library actions or NexPlay commands...'
+                    placeholder: 'Search library actions or Nagic commands...'
                 };
             }
             return defaults;
@@ -33162,7 +33162,7 @@ isQueueOverlayOpen: false
                     state.isPlaying = false;
                     resetProgressUI();
                     document.getElementById('mini-title').innerText = "Standby";
-                    document.getElementById('mini-artist').innerText = "NexPlay OS";
+                    document.getElementById('mini-artist').innerText = "Nagic OS";
                     document.getElementById('mini-cover').src = "";
                     document.getElementById('mini-cover').classList.add('hidden');
                     updatePlayIcons();
@@ -34102,7 +34102,7 @@ isQueueOverlayOpen: false
         init().catch((error) => {
             console.error(error);
             try {
-                showToast(error?.message || 'NexPlay failed to initialize.', 'error');
+                showToast(error?.message || 'Nagic failed to initialize.', 'error');
             } catch (_) {}
         });
 	    </script>
@@ -34114,7 +34114,7 @@ isQueueOverlayOpen: false
     </script>
     <script>
         (function initNexplayNextOptionalBoot() {
-            // Keep NexPlay HTML single-runtime by default.
+            // Keep Nagic HTML single-runtime by default.
             // Enable only when explicitly opted in.
             if (!window.NEXPLAY_FLAGS?.enable_next_bootstrap) return;
             const isHttp = location.protocol === 'http:' || location.protocol === 'https:';

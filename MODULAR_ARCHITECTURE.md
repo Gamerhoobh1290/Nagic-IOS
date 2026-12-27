@@ -1,6 +1,6 @@
-# NexPlay Modular Architecture
+# Nagic Modular Architecture
 
-NexPlay now uses a staged modular architecture. The app entrypoint is `index.html`; `NexPlay.html` remains as a compatibility launcher for old desktop and web links.
+Nagic now uses a staged modular architecture. The app entrypoint is `index.html`; `Nagic.html` remains as a compatibility launcher for old desktop and web links.
 
 ## Structure
 

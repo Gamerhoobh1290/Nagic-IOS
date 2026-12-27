@@ -215,7 +215,7 @@ test('High End tab motion respects every performance and accessibility gate', ()
         [{ preset: '', bodyClasses: [] }, false, 'unselected preset'],
         [{ tier: 'degraded', bodyClasses: ['performance-preset-high-end', 'creative-throttle-degraded'] }, false, 'adaptive degraded tier'],
         [{ tier: 'low', bodyClasses: ['performance-preset-high-end', 'creative-throttle-low'] }, false, 'adaptive low tier'],
-        [{ bodyClasses: ['performance-preset-high-end', 'reduce-motion'] }, false, 'NexPlay Reduced Motion'],
+        [{ bodyClasses: ['performance-preset-high-end', 'reduce-motion'] }, false, 'Nagic Reduced Motion'],
         [{ osReducedMotion: true }, false, 'operating-system reduced motion'],
         [{ documentHidden: true }, false, 'hidden document'],
         [{ activeTab: 'online-videos' }, false, 'Online Videos playback surface'],

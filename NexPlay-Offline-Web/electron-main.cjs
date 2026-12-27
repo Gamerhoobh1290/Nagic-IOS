@@ -76,7 +76,7 @@ function createMainWindow() {
     minWidth: 1024,
     minHeight: 680,
     backgroundColor: '#050505',
-    title: 'NexPlay Offline',
+    title: 'Nagic Offline',
     icon: ICON_PATH,
     autoHideMenuBar: true,
     webPreferences: {
@@ -101,7 +101,13 @@ function createMainWindow() {
   return window;
 }
 
-app.setName('NexPlay Offline');
+// Keep the installed offline library and its Chromium storage in place.
+const existingProfile = path.join(app.getPath('appData'), 'NexPlay Offline');
+if (require('fs').existsSync(existingProfile)) {
+  app.setPath('userData', existingProfile);
+  app.setPath('sessionData', existingProfile);
+}
+app.setName('Nagic Offline');
 
 app.whenReady().then(() => {
   Menu.setApplicationMenu(null);

@@ -1,5 +1,5 @@
 /* Legacy Web Audio equalizer and visualizer runtime.
- * Extracted from NexPlay.html without behavior changes. New code should use js/core, js/ui, and js/features modules. */
+ * Extracted from Nagic.html without behavior changes. New code should use js/core, js/ui, and js/features modules. */
 
 	        // --- ADVANCED AUDIO (EQ & VISUALIZER) ---
 	        function getEqSettingsSnapshot() {

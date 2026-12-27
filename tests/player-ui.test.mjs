@@ -295,7 +295,7 @@ test('online music iframe errors retry alternate YouTube sources before final fa
     assert.match(errorBody, /rememberFailedOnlineMusicTrack\(current,[\s\S]*?videoId:\s*current\?\.videoId/);
     assert.match(errorBody, /retryOnlineMusicPlaybackAfterPlayerError\(current/);
     assert.match(errorBody, /if \(retryStarted\) \{/);
-    assert.match(errorBody, /153:\s*'YouTube could not verify the NexPlay player origin/);
+    assert.match(errorBody, /153:\s*'YouTube could not verify the Nagic player origin/);
 });
 
 test('online music iframe failures try desktop audio fallback before marking the song failed', () => {

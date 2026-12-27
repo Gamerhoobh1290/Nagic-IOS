@@ -1,5 +1,5 @@
 /**
- * Basic HTML sanitizer for NexPlay overlays and plugin-provided UI content.
+ * Basic HTML sanitizer for Nagic overlays and plugin-provided UI content.
  * It removes inline event handlers, script/style/link/meta tags, and javascript: URLs.
  * @param {string} html
  */

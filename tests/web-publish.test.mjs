@@ -40,14 +40,14 @@ function runRouteScript(relativePath, href, windowOverrides = {}) {
 }
 
 function runLauncher({
-  href = 'https://nexplay.example/NexPlay.html?source=test#queue',
+  href = 'https://nexplay.example/Nagic.html?source=test#queue',
   userAgent = '',
   platform = '',
   maxTouchPoints = 0,
   coarsePointer = false,
   narrowScreen = false,
 } = {}) {
-  return runRouteScript('NexPlay.html', href, {
+  return runRouteScript('Nagic.html', href, {
     navigator: { userAgent, platform, maxTouchPoints },
     matchMedia(query) {
       return {
@@ -231,7 +231,7 @@ function listRelativeFiles(directory) {
 
 test('desktop shell uses packaged vendor assets and the compatibility launcher routes deterministically', () => {
   const desktop = readProjectFile('index.html');
-  const launcher = readProjectFile('NexPlay.html');
+  const launcher = readProjectFile('Nagic.html');
   const notFound = readProjectFile('404.html');
   const packageMetadata = JSON.parse(readProjectFile('package.json'));
   assert.doesNotMatch(desktop, /node_modules[\\/]/i);
@@ -239,16 +239,16 @@ test('desktop shell uses packaged vendor assets and the compatibility launcher r
   assert.match(desktop, /\.\/vendor\/lucide\/lucide\.min\.js/);
   assert.match(desktop, /\.\/vendor\/chart\/chart\.umd\.min\.js/);
   assert.doesNotMatch(launcher, /http-equiv=["']refresh["']/i);
-  assert.match(launcher, /NexPlay\.mobile\.html/);
+  assert.match(launcher, /Nagic\.mobile\.html/);
   assert.match(launcher, /['"]\/index\.html['"]/);
-  assert.match(launcher, /['"]\/NexPlay\.mobile\.html['"]/);
+  assert.match(launcher, /['"]\/Nagic\.mobile\.html['"]/);
   assert.match(launcher, /destination\.search = window\.location\.search/);
   assert.match(launcher, /destination\.hash = window\.location\.hash/);
   assert.match(launcher, /&middot;/);
   assert.doesNotMatch(launcher, /[ÂÃ]|�/);
-  assert.match(notFound, /http-equiv="refresh" content="0; url=\/NexPlay\.html"/);
+  assert.match(notFound, /http-equiv="refresh" content="0; url=\/Nagic\.html"/);
   assert.match(notFound, /href="\/assets\/NexPlay_N_final_256\.ico"/);
-  assert.match(notFound, /href="\/NexPlay\.html"/);
+  assert.match(notFound, /href="\/Nagic\.html"/);
   assert.match(notFound, /destination\.search = window\.location\.search/);
   assert.match(notFound, /destination\.hash = window\.location\.hash/);
   assert.ok(packageMetadata.build.files.includes('vendor/**/*'));
@@ -259,36 +259,36 @@ test('desktop shell uses packaged vendor assets and the compatibility launcher r
   );
   assert.equal(
     runLauncher({ coarsePointer: true, narrowScreen: true }),
-    'https://nexplay.example/NexPlay.mobile.html?source=test#queue'
+    'https://nexplay.example/Nagic.mobile.html?source=test#queue'
   );
   assert.equal(
     runLauncher({ platform: 'MacIntel', maxTouchPoints: 5 }),
-    'https://nexplay.example/NexPlay.mobile.html?source=test#queue'
+    'https://nexplay.example/Nagic.mobile.html?source=test#queue'
   );
   assert.equal(
     runLauncher({
-      href: 'https://nexplay.example/deep/missing/NexPlay.html?source=nested#online-music',
+      href: 'https://nexplay.example/deep/missing/Nagic.html?source=nested#online-music',
     }),
     'https://nexplay.example/index.html?source=nested#online-music'
   );
   assert.equal(
     runLauncher({
-      href: 'https://nexplay.example/deep/missing/NexPlay.html?source=nested#online-music',
+      href: 'https://nexplay.example/deep/missing/Nagic.html?source=nested#online-music',
       coarsePointer: true,
       narrowScreen: true,
     }),
-    'https://nexplay.example/NexPlay.mobile.html?source=nested#online-music'
+    'https://nexplay.example/Nagic.mobile.html?source=nested#online-music'
   );
   assert.equal(
     runNotFoundRouter('https://nexplay.example/deep/missing/song?source=404#queue'),
-    'https://nexplay.example/NexPlay.html?source=404#queue'
+    'https://nexplay.example/Nagic.html?source=404#queue'
   );
 });
 
 test('mobile shell ships fully local assets and web staging produces a verifiable manifest', () => {
   const canonicalDesktopPath = path.join(projectRoot, 'index.html');
   const canonicalDesktopBefore = fs.readFileSync(canonicalDesktopPath, 'utf8');
-  const canonicalMobilePath = path.join(projectRoot, 'NexPlay.mobile.html');
+  const canonicalMobilePath = path.join(projectRoot, 'Nagic.mobile.html');
   const canonicalBefore = fs.readFileSync(canonicalMobilePath, 'utf8');
   const canonicalWorkerPath = path.join(projectRoot, 'sw.js');
   const canonicalWorkerBefore = fs.readFileSync(canonicalWorkerPath, 'utf8');
@@ -316,7 +316,7 @@ test('mobile shell ships fully local assets and web staging produces a verifiabl
     assert.equal(fs.readFileSync(canonicalMobilePath, 'utf8'), canonicalBefore);
     assert.equal(fs.readFileSync(canonicalWorkerPath, 'utf8'), canonicalWorkerBefore);
 
-    const stagedMobile = fs.readFileSync(path.join(outDir, 'NexPlay.mobile.html'), 'utf8');
+    const stagedMobile = fs.readFileSync(path.join(outDir, 'Nagic.mobile.html'), 'utf8');
     assert.doesNotMatch(stagedMobile, /fonts\.googleapis\.com|fonts\.gstatic\.com|unpkg\.com|cdn\.jsdelivr\.net/);
     assert.match(stagedMobile, /\.\/vendor\/fonts\/space-mono\/700\.css/);
     assert.match(stagedMobile, /\.\/vendor\/lucide\/lucide\.min\.js/);
@@ -388,6 +388,8 @@ test('staged web worker atomically installs a complete bounded same-origin shell
       'index.html',
       'manifest.iphone.webmanifest',
       'manifest.webmanifest',
+      'Nagic.html',
+      'Nagic.mobile.html',
       'NexPlay.html',
       'NexPlay.mobile.html',
       'nexplay-icon-brand.png',
@@ -462,14 +464,14 @@ test('staged web worker atomically installs a complete bounded same-origin shell
     );
     assert.equal(activation.claimCalls, 1);
 
-    const offlineLauncher = { source: 'precache', path: 'NexPlay.html' };
+    const offlineLauncher = { source: 'precache', path: 'Nagic.html' };
     const navigation = createServiceWorkerHarness(workerSource, {
       async fetchImpl() {
         throw new Error('offline');
       },
       matchCache(request) {
         const url = typeof request === 'string' ? request : request.url;
-        return url.endsWith('/NexPlay.html') ? offlineLauncher : null;
+        return url.endsWith('/Nagic.html') ? offlineLauncher : null;
       },
     });
     const navigationResult = navigation.dispatchFetch(createRequest(
@@ -481,14 +483,14 @@ test('staged web worker atomically installs a complete bounded same-origin shell
     assert.deepEqual(navigation.timeoutDelays, [4500]);
     assert.equal(navigation.clearTimeoutCalls, 1);
 
-    const maintenanceFallback = { source: 'precache', path: 'NexPlay.html', reason: 'server-503' };
+    const maintenanceFallback = { source: 'precache', path: 'Nagic.html', reason: 'server-503' };
     const maintenance = createServiceWorkerHarness(workerSource, {
       async fetchImpl() {
         return { ok: false, status: 503 };
       },
       matchCache(request) {
         const url = typeof request === 'string' ? request : request.url;
-        return url.endsWith('/NexPlay.html') ? maintenanceFallback : null;
+        return url.endsWith('/Nagic.html') ? maintenanceFallback : null;
       },
     });
     const maintenanceResult = maintenance.dispatchFetch(createRequest(
@@ -554,5 +556,5 @@ test('Netlify publishes the verified web staging output through the compatibilit
   const config = readProjectFile('netlify.toml');
   assert.match(config, /command\s*=\s*"npm run build:web-site"/);
   assert.match(config, /publish\s*=\s*"output\/nexplay-web-site"/);
-  assert.match(config, /from\s*=\s*"\/"[\s\S]*?to\s*=\s*"\/NexPlay\.html"[\s\S]*?status\s*=\s*200/);
+  assert.match(config, /from\s*=\s*"\/"[\s\S]*?to\s*=\s*"\/Nagic\.html"[\s\S]*?status\s*=\s*200/);
 });

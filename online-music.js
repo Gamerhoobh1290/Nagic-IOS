@@ -1,9 +1,9 @@
 /* Legacy online music import, provider, and persistence logic.
- * Extracted from NexPlay.html without behavior changes. New code should use js/core, js/ui, and js/features modules. */
+ * Extracted from Nagic.html without behavior changes. New code should use js/core, js/ui, and js/features modules. */
 
 /**
  * Import a YouTube / YouTube Music playlist: loads tracks via the Data API, saves each as an
- * online library entry, and creates a NexPlay playlist containing those tracks.
+ * online library entry, and creates a Nagic playlist containing those tracks.
  */
 async function importYouTubeMusicPlaylistFromInput(rawInput = '', options = {}) {
     if (onlineMusicPlaylistImportBusy) return null;
@@ -187,7 +187,7 @@ function saveOnlineMusicTrackToLibrary(trackId, options = {}) {
     if (state.activeTab === 'online-music') renderOnlineMusicContent();
     else renderTracks({ preserveScroll: true });
     if (!options.quiet) {
-        updateOnlineMusicFeedback(`Added "${saved.title}" to your NexPlay library.`, 'success');
+        updateOnlineMusicFeedback(`Added "${saved.title}" to your Nagic library.`, 'success');
         showToast('Added to library.', 'info');
     }
     return saved;
@@ -280,10 +280,10 @@ function syncOnlineMusicPlayerCard() {
         artist.classList.toggle('text-gray-500', !canOpenArtist);
     }
     if (status) {
-        if (!current) status.textContent = 'Play a result here, then use the shared NexPlay transport below.';
+        if (!current) status.textContent = 'Play a result here, then use the shared Nagic transport below.';
         else if (online.pendingTrackId && online.pendingTrackId === current.id) status.textContent = 'Downloading MP3 copy in the desktop queue.';
         else if (isConnecting) status.textContent = 'Connecting the hidden YouTube player...';
-        else if (online.isPlaying) status.textContent = isSaved ? 'Streaming through the shared NexPlay player.' : 'Streaming search result through the shared NexPlay player.';
+        else if (online.isPlaying) status.textContent = isSaved ? 'Streaming through the shared Nagic player.' : 'Streaming search result through the shared Nagic player.';
         else status.textContent = isSaved ? 'Saved streaming track ready in the shared player.' : 'Search result ready in the shared player.';
     }
     if (cover && fallback) {
@@ -3685,7 +3685,7 @@ function renderOnlineMusicReleaseView() {
                             <div class="mt-1 text-[10px] font-mono uppercase tracking-[0.14em] text-gray-500">${escapeHtml(availabilityLabel)}${release.publishedAt ? ` | ${escapeHtml((release.publishedAt || '').slice(0, 4))}` : ''}</div>
                             <p class="mt-3 max-w-3xl text-sm leading-6 text-gray-400">${escapeHtml(release.description || 'Play any track here, or jump back to the artist page to browse more releases.')}</p>
                             ${missingTrackCount > 0
-                                ? `<p class="mt-2 text-xs text-amber-200">Some songs are still unavailable. NexPlay recovered as many embeddable matches as it could.</p>`
+                                ? `<p class="mt-2 text-xs text-amber-200">Some songs are still unavailable. Nagic recovered as many embeddable matches as it could.</p>`
                                 : ''}
                         </div>
                     </div>
@@ -4018,7 +4018,7 @@ function renderOnlineMusicTab() {
         container.classList.remove('multi-select-active');
     }
     if (!getSafeAppOrigin()) {
-        updateOnlineMusicFeedback('YouTube embeds work best when NexPlay is served over http://localhost:5000/ instead of file://.', 'warn');
+        updateOnlineMusicFeedback('YouTube embeds work best when Nagic is served over http://localhost:5000/ instead of file://.', 'warn');
     } else {
         updateOnlineMusicFeedback(getOnlineMusicState().searchStatus, 'info');
     }

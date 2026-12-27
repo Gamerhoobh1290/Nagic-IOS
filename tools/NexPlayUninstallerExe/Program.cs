@@ -16,7 +16,7 @@ internal static class Program
 
 internal static class UninstallLauncher
 {
-    private const string ProductName = "NexPlay";
+    private const string ProductName = "Nagic";
     private const string UninstallRegistryPath = @"Software\Microsoft\Windows\CurrentVersion\Uninstall";
 
     public static int Run()
@@ -57,7 +57,7 @@ internal static class UninstallLauncher
             using var process = Process.Start(startInfo);
             if (process is null)
             {
-                throw new InvalidOperationException("The NexPlay uninstaller could not be started.");
+                throw new InvalidOperationException("The Nagic uninstaller could not be started.");
             }
 
             process.WaitForExit();
@@ -73,7 +73,7 @@ internal static class UninstallLauncher
             }
 
             MessageBox.Show(
-                $"The NexPlay uninstaller exited with code {process.ExitCode}.",
+                $"The Nagic uninstaller exited with code {process.ExitCode}.",
                 $"{ProductName} Uninstaller",
                 MessageBoxButtons.OK,
                 MessageBoxIcon.Warning);
@@ -158,7 +158,7 @@ internal static class UninstallLauncher
         var (fileName, arguments) = ParseCommand(commandText);
         if (!File.Exists(fileName))
         {
-            throw new FileNotFoundException("The installed NexPlay uninstaller was not found.", fileName);
+            throw new FileNotFoundException("The installed Nagic uninstaller was not found.", fileName);
         }
 
         return new ProcessStartInfo

@@ -1,9 +1,11 @@
-const CACHE_NAME = 'nexplay-shell-v11';
+const CACHE_NAME = 'nexplay-shell-v12';
 const CORE_ASSETS = [
     './',
     './index.html',
+    './Nagic.html',
     './NexPlay.html',
     './NexPlay.mobile.html',
+    './Nagic.mobile.html',
     './404.html',
     './manifest.webmanifest',
     './manifest.iphone.webmanifest',
@@ -119,11 +121,11 @@ self.addEventListener('fetch', (event) => {
                 .catch(async () => {
                     const cache = await caches.open(CACHE_NAME);
                     return cache.match(request)
-                        || cache.match('./NexPlay.mobile.html')
+                        || cache.match('./Nagic.mobile.html')
                         || cache.match('./index.html')
-                        || cache.match('./NexPlay.html')
+                        || cache.match('./Nagic.html')
                         || cache.match('./')
-                        || new Response('NexPlay is offline and no cached shell is available.', {
+                        || new Response('Nagic is offline and no cached shell is available.', {
                             status: 503,
                             headers: { 'Content-Type': 'text/plain; charset=utf-8' }
                         });

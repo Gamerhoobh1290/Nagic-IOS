@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>NexPlay - Hyperion OS</title>
+    <title>Nagic - Hyperion OS</title>
     <meta name="theme-color" content="#06b6d4">
     <link rel="icon" href="./assets/NexPlay_N_final_256.ico" type="image/x-icon">
 
@@ -59,7 +59,7 @@
                         <i data-lucide="triangle" class="w-5 h-5 text-black fill-black rotate-90"></i>
                     </div>
                     <div>
-                        <h1 class="font-black text-xl tracking-tight text-white leading-none">NEXPLAY</h1>
+                        <h1 class="font-black text-xl tracking-tight text-white leading-none">NAGIC</h1>
                         <span class="text-[9px] font-mono text-gray-400 tracking-[0.3em] uppercase">Hyperion Build</span>
                     </div>
                 </div>
@@ -282,7 +282,7 @@
                             <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-2">
                                 <div>
                                     <h2 class="text-white font-bold text-sm md:text-base tracking-wide">Video URL Hub</h2>
-                                    <p class="text-xs text-gray-400">Paste YouTube, Vimeo, Dailymotion, or direct video links to watch inside NexPlay.</p>
+                                    <p class="text-xs text-gray-400">Paste YouTube, Vimeo, Dailymotion, or direct video links to watch inside Nagic.</p>
                                 </div>
                                 <span class="text-[10px] font-mono uppercase tracking-[0.16em] text-gray-500">Paste -> Load -> Watch</span>
                             </div>
@@ -291,9 +291,9 @@
                                 <button id="video-url-load-btn" class="px-4 py-3 rounded-xl bg-white text-black text-xs font-black uppercase tracking-wide hover:scale-[1.02] transition-transform">Load</button>
                                 <button id="video-url-save-btn" class="px-4 py-3 rounded-xl bg-white/10 border border-white/15 text-white text-xs font-bold uppercase tracking-wide hover:bg-white/20 transition-colors">Save</button>
                             </div>
-                            <p id="video-url-feedback" class="text-xs text-gray-400">Ready. Paste a URL and NexPlay will auto-detect the player.</p>
+                            <p id="video-url-feedback" class="text-xs text-gray-400">Ready. Paste a URL and Nagic will auto-detect the player.</p>
                             <div id="video-url-player" class="video-url-player-shell rounded-xl overflow-hidden border border-white/10">
-                                <div class="video-url-placeholder">Paste a video URL to start watching inside NexPlay.</div>
+                                <div class="video-url-placeholder">Paste a video URL to start watching inside Nagic.</div>
                             </div>
                             <div class="pt-1">
                                 <div class="flex items-center justify-between mb-2">
@@ -333,7 +333,7 @@
                         <p id="online-music-feedback" role="status" aria-live="polite" aria-atomic="true" class="text-xs text-gray-400">Ready. Search streaming music, import YouTube Music playlists, add songs to your library, or use the desktop app for MP3 downloads.</p>
                                     <div class="rounded-xl border border-white/10 bg-black/25 p-3 space-y-2">
                                         <div class="text-[10px] font-black uppercase tracking-[0.16em] text-cyan-300/80">YouTube Music playlists</div>
-                                        <p class="text-[11px] text-gray-500">Paste a <span class="text-gray-300">music.youtube.com</span> or <span class="text-gray-300">youtube.com/playlist</span> link. NexPlay fetches tracks with your YouTube Data API key, adds them as streaming library items, and creates a playlist under Playlists.</p>
+                                        <p class="text-[11px] text-gray-500">Paste a <span class="text-gray-300">music.youtube.com</span> or <span class="text-gray-300">youtube.com/playlist</span> link. Nagic fetches tracks with your YouTube Data API key, adds them as streaming library items, and creates a playlist under Playlists.</p>
                                         <div class="flex flex-col sm:flex-row gap-2">
                                             <input id="online-music-playlist-url-input" type="text" placeholder="https://music.youtube.com/playlist?list=..." class="flex-1 bg-black/50 border border-white/10 rounded-lg px-3 py-2 text-xs text-white placeholder-gray-600 focus:outline-none focus:border-cyan-500">
                                             <button type="button" id="online-music-playlist-import-btn" class="shrink-0 px-4 py-2 rounded-lg border border-cyan-500/40 bg-cyan-500/10 text-[11px] font-black uppercase tracking-wide text-cyan-100 hover:bg-cyan-500/20 transition">Import playlist</button>
@@ -341,14 +341,14 @@
                                     </div>
                                     <div class="rounded-xl border border-white/10 bg-black/25 p-3 space-y-2">
                                         <div class="text-[10px] font-black uppercase tracking-[0.16em] text-emerald-300/80">Spotify to YouTube Music</div>
-                                        <p class="text-[11px] text-gray-500">To bring a Spotify playlist into NexPlay, first transfer it to YouTube Music with Soundiiz. Then come back here and paste the YouTube Music playlist link into the NexPlay importer above.</p>
+                                        <p class="text-[11px] text-gray-500">To bring a Spotify playlist into Nagic, first transfer it to YouTube Music with Soundiiz. Then come back here and paste the YouTube Music playlist link into the Nagic importer above.</p>
                                         <a href="https://soundiiz.com/tutorial/spotify-to-youtube-music" target="_blank" rel="noopener noreferrer" class="inline-flex items-center rounded-lg border border-emerald-400/30 bg-emerald-500/10 px-4 py-2 text-[11px] font-black uppercase tracking-wide text-emerald-200 transition hover:bg-white/10">Open Soundiiz</a>
                                     </div>
                                 </div>
                                 <div class="rounded-2xl border border-white/10 bg-black/30 p-4">
                                     <div class="text-[10px] uppercase tracking-[0.18em] text-cyan-300/80 font-black">Shared Player</div>
-                                    <h3 class="mt-2 text-lg font-black text-white">Online songs use the same NexPlay transport as local files.</h3>
-                                    <p id="online-music-current-status" class="mt-2 text-sm text-gray-400">Play a result here, then use the normal NexPlay controls below. The YouTube iframe stays hidden and local playback is stopped automatically.</p>
+                                    <h3 class="mt-2 text-lg font-black text-white">Online songs use the same Nagic transport as local files.</h3>
+                                    <p id="online-music-current-status" class="mt-2 text-sm text-gray-400">Play a result here, then use the normal Nagic controls below. The YouTube iframe stays hidden and local playback is stopped automatically.</p>
                                     <div class="mt-4 flex items-center gap-3 rounded-2xl border border-white/10 bg-black/40 px-3 py-3">
                                         <div class="relative h-14 w-14 shrink-0 overflow-hidden rounded-xl border border-white/10 bg-black/60">
                                             <img id="online-music-current-cover" src="" alt="Current online track cover" class="hidden h-full w-full object-cover">
@@ -401,7 +401,7 @@
                                     <div class="max-w-3xl text-left">
                                         <div class="inline-flex items-center gap-2 rounded-full border border-cyan-400/20 bg-cyan-400/10 px-4 py-2 text-[11px] font-black uppercase tracking-[0.18em] text-cyan-200">
                                             <i data-lucide="sparkles" class="h-4 w-4"></i>
-                                            Welcome To NexPlay
+                                            Welcome To Nagic
                                         </div>
                                         <h2 class="mt-4 text-4xl md:text-5xl font-black tracking-tight text-white">Bring your songs in, then start playing right away.</h2>
                                         <p class="mt-4 max-w-2xl text-sm md:text-base leading-7 text-gray-300">Import music from your device, click any track to play it, and use favorites, playlists, right-click actions, and simple settings as you go. This screen is here to help first-time users get moving fast.</p>
@@ -418,7 +418,7 @@
                                             <i data-lucide="upload" class="h-5 w-5"></i>
                                         </div>
                                         <h3 class="text-lg font-black text-white">1. Import your music</h3>
-                                        <p class="mt-2 text-sm leading-6 text-gray-300">Click <span class="font-semibold text-white">Import Songs</span> or drag files into the window. NexPlay accepts common audio formats like MP3, M4A, FLAC, WAV, AAC, OGG, and Opus. For the cleanest titles and artists, it is best to name files like <span class="font-semibold text-white">Artist - Song</span>.</p>
+                                        <p class="mt-2 text-sm leading-6 text-gray-300">Click <span class="font-semibold text-white">Import Songs</span> or drag files into the window. Nagic accepts common audio formats like MP3, M4A, FLAC, WAV, AAC, OGG, and Opus. For the cleanest titles and artists, it is best to name files like <span class="font-semibold text-white">Artist - Song</span>.</p>
                                         <p class="mt-3 text-xs font-mono uppercase tracking-[0.14em] text-gray-500">Best results: use Artist - Song. Tip: start with 3 to 5 songs for your first test.</p>
                                     </article>
                                     <article class="rounded-[1.5rem] border border-white/10 bg-black/30 p-5 text-left">
@@ -445,7 +445,7 @@
                                     </div>
                                     <div class="rounded-[1.5rem] border border-white/10 bg-white/[0.04] p-5 text-left">
                                         <div class="text-[11px] font-black uppercase tracking-[0.18em] text-cyan-200">Works Beyond Songs Too</div>
-                                        <p class="mt-3 text-sm leading-7 text-gray-300">If you want more than local songs, NexPlay also supports local video files and an Online Videos hub for saved video links.</p>
+                                        <p class="mt-3 text-sm leading-7 text-gray-300">If you want more than local songs, Nagic also supports local video files and an Online Videos hub for saved video links.</p>
                                     </div>
                                 </div>
                             </div>
@@ -494,7 +494,7 @@
             <!-- Info -->
 	            <div class="hidden sm:block min-w-[120px] max-w-[200px] cursor-pointer" onclick="openNowPlaying()">
                 <div id="mini-title" class="text-sm font-bold text-white truncate">Standby</div>
-                <div id="mini-artist" class="text-xs text-gray-400 truncate font-mono">NexPlay OS</div>
+                <div id="mini-artist" class="text-xs text-gray-400 truncate font-mono">Nagic OS</div>
             </div>
 
             <!-- Controls -->
@@ -895,7 +895,7 @@
                     </div>
                     <div class="flex-1 min-w-0">
                         <div id="command-palette-title" class="text-sm font-black uppercase tracking-[0.22em] text-white">Command Palette</div>
-                        <div id="command-palette-subtitle" class="text-xs text-gray-400">Jump through NexPlay actions, views, and tracks.</div>
+                        <div id="command-palette-subtitle" class="text-xs text-gray-400">Jump through Nagic actions, views, and tracks.</div>
                     </div>
                     <button onclick="closeCommandPalette()" class="p-2 rounded-full text-gray-500 hover:text-white hover:bg-white/10 transition" aria-label="Close command palette">
                         <i data-lucide="x" class="w-5 h-5"></i>
@@ -957,13 +957,13 @@
             <div class="performance-preset-brand-row">
                 <div class="performance-preset-brand-mark" aria-hidden="true">N</div>
                 <div>
-                    <div class="performance-preset-kicker">Tune NexPlay to this PC</div>
-                    <div class="performance-preset-brand-name">NexPlay</div>
+                    <div class="performance-preset-kicker">Tune Nagic to this PC</div>
+                    <div class="performance-preset-brand-name">Nagic</div>
                 </div>
             </div>
             <div class="performance-preset-intro">
                 <h2 id="performance-preset-title">Choose your performance mode</h2>
-                <p id="performance-preset-description">Both modes keep every NexPlay feature. Pick the visual experience that fits this computer.</p>
+                <p id="performance-preset-description">Both modes keep every Nagic feature. Pick the visual experience that fits this computer.</p>
             </div>
             <div class="performance-preset-choice-grid">
                 <button type="button" class="performance-preset-choice" data-performance-choice="low-end" onclick="selectDesktopPerformancePreset('low-end', { source: 'onboarding' })">
